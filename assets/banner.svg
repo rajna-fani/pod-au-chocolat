@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<title>pod-au-chocolat</title>
+<rect width="1280" height="640" fill="#F6F1E7"/>
+<g transform="translate(96,112) scale(0.81)">
+<rect x="32" y="32" width="448" height="448" rx="112" fill="#22163A"/>
+<rect x="32" y="32" width="448" height="448" rx="112" fill="none" stroke="#673AB7" stroke-width="16"/>
+<ellipse cx="252" cy="382" rx="128" ry="14" fill="#160D28"/>
+<g transform="translate(4,2)">
+<g fill="#A8561F"><rect x="188.0" y="142.0" width="232" height="146" rx="62"/></g>
+<g fill="#A8561F"><rect x="186.0" y="143.8" width="232" height="146" rx="62"/></g>
+<g fill="#A9571F"><rect x="184.0" y="145.5" width="232" height="146" rx="62"/></g>
+<g fill="#A9581F"><rect x="182.0" y="147.2" width="232" height="146" rx="62"/></g>
+<g fill="#AA5820"><rect x="180.0" y="149.0" width="232" height="146" rx="62"/></g>
+<g fill="#AB5920"><rect x="178.0" y="150.8" width="232" height="146" rx="62"/></g>
+<g fill="#AB5A20"><rect x="176.0" y="152.5" width="232" height="146" rx="62"/></g>
+<g fill="#AC5A21"><rect x="174.0" y="154.2" width="232" height="146" rx="62"/></g>
+<g fill="#AD5B21"><rect x="172.0" y="156.0" width="232" height="146" rx="62"/></g>
+<g fill="#AD5C21"><rect x="170.0" y="157.8" width="232" height="146" rx="62"/></g>
+<g fill="#AE5C22"><rect x="168.0" y="159.5" width="232" height="146" rx="62"/></g>
+<g fill="#AF5D22"><rect x="166.0" y="161.2" width="232" height="146" rx="62"/></g>
+<g fill="#AF5E22"><rect x="164.0" y="163.0" width="232" height="146" rx="62"/></g>
+<path d="M164.0 236.0 L164.0 225.0 Q164.0 163.0 226.0 163.0 L334.0 163.0 Q396.0 163.0 396.0 225.0 L396.0 236.0" fill="none" stroke="#83400F" stroke-width="8" stroke-linecap="round"/>
+<g fill="#B05E23"><rect x="162.0" y="164.8" width="232" height="146" rx="62"/></g>
+<g fill="#B15F23"><rect x="160.0" y="166.5" width="232" height="146" rx="62"/></g>
+<g fill="#B16023"><rect x="158.0" y="168.2" width="232" height="146" rx="62"/></g>
+<g fill="#B26124"><rect x="156.0" y="170.0" width="232" height="146" rx="62"/></g>
+<g fill="#B26124"><rect x="154.0" y="171.8" width="232" height="146" rx="62"/></g>
+<g fill="#B36224"><rect x="152.0" y="173.5" width="232" height="146" rx="62"/></g>
+<g fill="#B46324"><rect x="150.0" y="175.2" width="232" height="146" rx="62"/></g>
+<g fill="#B46325"><rect x="148.0" y="177.0" width="232" height="146" rx="62"/></g>
+<g fill="#B56425"><rect x="146.0" y="178.8" width="232" height="146" rx="62"/></g>
+<g fill="#B66525"><rect x="144.0" y="180.5" width="232" height="146" rx="62"/></g>
+<g fill="#B66526"><rect x="142.0" y="182.2" width="232" height="146" rx="62"/></g>
+<g fill="#B76626"><rect x="140.0" y="184.0" width="232" height="146" rx="62"/></g>
+<path d="M140.0 257.0 L140.0 246.0 Q140.0 184.0 202.0 184.0 L310.0 184.0 Q372.0 184.0 372.0 246.0 L372.0 257.0" fill="none" stroke="#83400F" stroke-width="8" stroke-linecap="round"/>
+<g fill="#B86726"><rect x="138.0" y="185.8" width="232" height="146" rx="62"/></g>
+<g fill="#B86727"><rect x="136.0" y="187.5" width="232" height="146" rx="62"/></g>
+<g fill="#B96827"><rect x="134.0" y="189.2" width="232" height="146" rx="62"/></g>
+<g fill="#BA6927"><rect x="132.0" y="191.0" width="232" height="146" rx="62"/></g>
+<g fill="#BA6928"><rect x="130.0" y="192.8" width="232" height="146" rx="62"/></g>
+<g fill="#BB6A28"><rect x="128.0" y="194.5" width="232" height="146" rx="62"/></g>
+<g fill="#BC6B28"><rect x="126.0" y="196.2" width="232" height="146" rx="62"/></g>
+<g fill="#BC6C29"><rect x="124.0" y="198.0" width="232" height="146" rx="62"/></g>
+<g fill="#BD6C29"><rect x="122.0" y="199.8" width="232" height="146" rx="62"/></g>
+<g fill="#BD6D29"><rect x="120.0" y="201.5" width="232" height="146" rx="62"/></g>
+<g fill="#BE6E29"><rect x="118.0" y="203.2" width="232" height="146" rx="62"/></g>
+<g fill="#BF6E2A"><rect x="116.0" y="205.0" width="232" height="146" rx="62"/></g>
+<path d="M116.0 278.0 L116.0 267.0 Q116.0 205.0 178.0 205.0 L286.0 205.0 Q348.0 205.0 348.0 267.0 L348.0 278.0" fill="none" stroke="#83400F" stroke-width="8" stroke-linecap="round"/>
+<g fill="#BF6F2A"><rect x="114.0" y="206.8" width="232" height="146" rx="62"/></g>
+<g fill="#C0702A"><rect x="112.0" y="208.5" width="232" height="146" rx="62"/></g>
+<g fill="#C1702B"><rect x="110.0" y="210.2" width="232" height="146" rx="62"/></g>
+<g fill="#C1712B"><rect x="108.0" y="212.0" width="232" height="146" rx="62"/></g>
+<g fill="#C2722B"><rect x="106.0" y="213.8" width="232" height="146" rx="62"/></g>
+<g fill="#C3722C"><rect x="104.0" y="215.5" width="232" height="146" rx="62"/></g>
+<g fill="#C3732C"><rect x="102.0" y="217.2" width="232" height="146" rx="62"/></g>
+<g fill="#C4742C"><rect x="100.0" y="219.0" width="232" height="146" rx="62"/></g>
+<g fill="#C5742D"><rect x="98.0" y="220.8" width="232" height="146" rx="62"/></g>
+<g fill="#C5752D"><rect x="96.0" y="222.5" width="232" height="146" rx="62"/></g>
+<g fill="#C6762D"><rect x="94.0" y="224.2" width="232" height="146" rx="62"/></g>
+<g fill="#C7772E"><rect x="92.0" y="226.0" width="232" height="146" rx="62"/></g>
+<g fill="#F4D49A"><rect x="100.0" y="234.0" width="216" height="130" rx="54"/></g>
+<rect x="112" y="246" width="192" height="106" rx="42" fill="none" stroke="#E0AC62" stroke-width="5"/>
+<rect x="126" y="260" width="164" height="78" rx="28" fill="none" stroke="#E0AC62" stroke-width="5"/>
+<rect x="138.0" y="276" width="140" height="22" rx="5" fill="#3E1F12"/>
+<rect x="250.0" y="283" width="18" height="8" rx="4" fill="#B794F6"/>
+<rect x="138.0" y="308" width="140" height="22" rx="5" fill="#3E1F12"/>
+<rect x="250.0" y="315" width="18" height="8" rx="4" fill="#B794F6"/>
+</g>
+</g>
+<g font-family="Georgia, 'Times New Roman', serif">
+<text x="574" y="318" font-size="82" fill="#2B1A10" letter-spacing="-1"><tspan fill="#673AB7">pod</tspan><tspan fill="#9C7B62">-au-</tspan><tspan>chocolat</tspan></text>
+<rect x="578" y="352" width="72" height="6" rx="3" fill="#C7772E"/>
+<text x="576" y="414" font-size="34" font-style="italic" fill="#6B5444">Dataset in. Validated Croissant out.</text>
+</g>
+</svg>
