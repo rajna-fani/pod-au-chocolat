@@ -1,0 +1,35 @@
+[project]
+name = "pod-au-chocolat"
+version = "0.1.0"
+description = "Bake a dataset into validated Croissant metadata, with the human parts filled by an open model on Runpod."
+readme = "README.md"
+authors = [
+    { name = "Rajna Fani", email = "rajnafani35@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "croissant-baker[mcp]>=0.9.0",
+    "fastapi>=0.166.0",
+    "huggingface-hub>=2.6.0",
+    "openai>=3.66.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "runpod>=2.4.1",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.9,<0.9.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+pod-au-chocolat = "pod_au_chocolat.cli:main"
+
+[tool.ruff]
+line-length = 100
