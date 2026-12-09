@@ -147,7 +147,8 @@ def _model_configured() -> bool:
 
 def _from_fill(exc: BaseException) -> bool:
     """True when the exception was raised inside fill.py, the model step."""
-    return any(Path(fr.filename).name == "fill.py" for fr in traceback.extract_tb(exc.__traceback__))
+    frames = traceback.extract_tb(exc.__traceback__)
+    return any(Path(fr.filename).name == "fill.py" for fr in frames)
 
 
 def _bake(source: str, tmp: Path) -> dict:

@@ -271,3 +271,5 @@ input[type="text"]:focus { outline: none; border-bottom-color: var(--crust); }
 .log .json { max-height: 240px; margin-top: 8px; white-space: pre-wrap; }
 
 .foot { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 0.7rem; }
+
+.mark { width: 0.9em; height: 0.9em; vertical-align: -0.08em; margin-right: 0.3em; }

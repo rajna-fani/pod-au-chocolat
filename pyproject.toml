@@ -33,3 +33,9 @@ pod-au-chocolat = "pod_au_chocolat.cli:main"
 
 [tool.ruff]
 line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

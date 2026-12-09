@@ -28,6 +28,7 @@ from pod_au_chocolat.pipeline import run
 
 HERE = Path(__file__).parent
 OUT = HERE / "results"
+BUDGET_MB = 30  # Baker needs a sample per file type, not the whole dataset
 
 
 def norm_license(s: str) -> str:
@@ -37,9 +38,17 @@ def norm_license(s: str) -> str:
     return s.replace("cc-by-", "cc-by-").replace(".0", "-0").replace("--", "-")
 
 
+RAI_TERMS = {
+    "dataCollection", "dataCollectionType", "dataBiases", "dataLimitations", "dataUseCases",
+    "personalSensitiveInformation", "dataSocialImpact", "dataReleaseMaintenancePlan",
+    "dataAnnotationProtocol", "dataPreprocessingProtocol",
+}
+
+
 def producer_rai(path: Path) -> int:
+    """RAI values on the dataset node, under any prefix (rai:, cr: or bare)."""
     d = json.loads(path.read_text())
-    return sum(1 for k in d if k.startswith("rai:") or k.startswith("rai_"))
+    return sum(1 for k, v in d.items() if k.split(":")[-1] in RAI_TERMS and v)
 
 
 def one(pick: dict, retries: int = 2) -> dict:
@@ -47,7 +56,7 @@ def one(pick: dict, retries: int = 2) -> dict:
     for attempt in range(retries + 1):
         work = Path(tempfile.mkdtemp(prefix="pac-eval-"))
         try:
-            res = run(repo, workdir=work)
+            res = run(repo, workdir=work, budget_mb=BUDGET_MB)
             break
         except Exception as e:  # network blips on HF or the endpoint
             res = {"ok": False, "stage": "exception", "error": repr(e)[-500:]}
@@ -59,6 +68,7 @@ def one(pick: dict, retries: int = 2) -> dict:
     lic = pick.get("license") or ""
     row["hf_license"] = "" if lic == "unspecified" else lic
     if not res.get("ok"):
+        row["stage"] = res.get("stage")
         row["error"] = f"{res.get('stage')}: {res.get('error', '')[:300]}"
         return row
     f = res["filled"]
@@ -88,6 +98,8 @@ def summarize(rows: list[dict]) -> dict:
     lic = [r for r in ok if r["hf_license"]]
     return {
         "datasets": len(rows),
+        "gated": sum(r.get("stage") == "gated" for r in rows),
+        "unsupported_format": sum(r.get("stage") == "unsupported" for r in rows),
         "completed": len(ok),
         "valid": sum(r["valid"] for r in ok),
         "producer_with_any_rai": sum(r["producer_rai"] > 0 for r in rows),

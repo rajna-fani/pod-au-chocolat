@@ -9,6 +9,9 @@ import tempfile
 import time
 from pathlib import Path
 
+from huggingface_hub import hf_hub_url
+from huggingface_hub.errors import GatedRepoError, RepositoryNotFoundError
+
 from . import fill
 from .sources import Source, from_dir, from_hf, parse_hf_id
 
@@ -29,6 +32,24 @@ def _validate(path: Path) -> tuple[bool, str]:
     return r.returncode == 0, (r.stdout + r.stderr)[-2000:]
 
 
+def point_at_hub(jsonld: dict, src: Source) -> None:
+    """Make file entries describe the real files on the Hub, not our local sample."""
+    if not src.repo_id:
+        return
+    for d in jsonld.get("distribution", []):
+        path = d.get("contentUrl")
+        if d.get("@type") != "cr:FileObject" or not path or "://" in path:
+            continue
+        d["contentUrl"] = hf_hub_url(src.repo_id, path, repo_type="dataset")
+        if path in src.remote:
+            size, sha = src.remote[path]
+            d["contentSize"] = str(size)
+            if sha:
+                d["sha256"] = sha
+            else:
+                d.pop("sha256", None)
+
+
 def summarize(jsonld: dict, limit: int = 40) -> str:
     """Short text view of what Baker found, for the prompt."""
     lines = []
@@ -40,12 +61,17 @@ def summarize(jsonld: dict, limit: int = 40) -> str:
     return "files: " + ", ".join(map(str, files)) + "\nrecord sets:\n" + "\n".join(lines)
 
 
-def run(source: str | Path, workdir: Path | None = None, use_model: bool = True) -> dict:
+def run(source: str | Path, workdir: Path | None = None, use_model: bool = True,
+        budget_mb: int = 200) -> dict:
     """Bake one dataset. `source` is a Hugging Face id/URL or a local folder."""
     t0 = time.time()
     workdir = Path(workdir or tempfile.mkdtemp(prefix="pac-"))
     hf = parse_hf_id(str(source)) if not Path(str(source)).exists() else None
-    src = from_hf(hf, workdir / "data") if hf else from_dir(Path(source))
+    try:
+        src = from_hf(hf, workdir / "data", budget_mb=budget_mb) if hf else from_dir(Path(source))
+    except (GatedRepoError, RepositoryNotFoundError) as e:
+        stage = "gated" if isinstance(e, GatedRepoError) else "not_found"
+        return {"ok": False, "stage": stage, "error": str(e).splitlines()[0]}
     timings = {"fetch_s": round(time.time() - t0, 1)}
 
     # 1. structure only
@@ -53,7 +79,9 @@ def run(source: str | Path, workdir: Path | None = None, use_model: bool = True)
     r = _bake(src, plain, ["--description", f"{src.name} dataset",
                            "--creator", "Unknown", "--license", "unknown"])
     if r.returncode != 0 or not plain.exists():
-        return {"ok": False, "stage": "bake", "error": (r.stderr or r.stdout)[-2000:]}
+        err = (r.stderr or r.stdout)[-2000:]
+        stage = "unsupported" if "No supported files" in err or src.files_used == 0 else "bake"
+        return {"ok": False, "stage": stage, "error": err}
     base = json.loads(plain.read_text())
     timings["bake_s"] = round(time.time() - t0 - timings["fetch_s"], 1)
 
@@ -78,6 +106,9 @@ def run(source: str | Path, workdir: Path | None = None, use_model: bool = True)
     if r.returncode != 0 or not final.exists():
         return {"ok": False, "stage": "rebake", "error": (r.stderr or r.stdout)[-2000:]}
 
+    croissant = json.loads(final.read_text())
+    point_at_hub(croissant, src)
+    final.write_text(json.dumps(croissant, indent=2))
     valid, log = _validate(final)
     timings["total_s"] = round(time.time() - t0, 1)
     return {
@@ -90,6 +121,7 @@ def run(source: str | Path, workdir: Path | None = None, use_model: bool = True)
         "files_used": src.files_used,
         "has_card": bool(src.card.strip()),
         "filled": filled,
-        "croissant": json.loads(final.read_text()),
+        "croissant": croissant,
+        "sampled": bool(src.remote) or src.files_used < src.files_total,
         "timings": timings,
     }
