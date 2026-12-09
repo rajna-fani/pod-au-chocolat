@@ -77,13 +77,14 @@ def from_hf(repo_id: str, dest: Path, budget_mb: int = 200, head_mb: int = 4,
     used, per_ext, remote, picked = 0, {}, {}, 0
     for f, size, sha in data:
         ext = Path(f).suffix.lower()
-        cost = min(size, head) if ext in HEAD_EXTS else size
+        cost = min(size, head) if ext in HEAD_EXTS and sha else size
         first_of_type = per_ext.get(ext, 0) == 0
         if per_ext.get(ext, 0) >= 8 or size > max_file_mb * 1_000_000 and ext not in HEAD_EXTS:
             continue
         if not first_of_type and used + cost > budget:
             continue
-        if ext in HEAD_EXTS and size > head:
+        # Only cut files whose real sha256 the Hub publishes (LFS), so the output stays exact.
+        if ext in HEAD_EXTS and size > head and sha:
             _head(repo_id, f, dest, head)
             remote[f] = (size, sha)
         else:

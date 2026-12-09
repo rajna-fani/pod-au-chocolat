@@ -1,0 +1,3322 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench",
+  "name": "RDB2G-Bench",
+  "description": "RDB2G-Bench is a benchmark dataset for evaluating graph neural network models on relational database tasks. It contains experimental results from multiple GNN architectures across several relational database datasets. The data is organized in CSV files with columns for configuration identifiers, graph encodings, performance metrics, model parameters, training times, and task metadata.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. RDB2G-Bench [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "graph neural networks",
+    "relational databases",
+    "benchmark",
+    "tabular classification",
+    "tabular regression",
+    "graph-ml"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "rai:dataCollection": "The dataset is created by converting relational database data into graph representations for benchmarking.",
+  "rai:dataUseCases": "It is intended for benchmarking graph neural network models on relational database tasks such as classification, regression, and recommendation.",
+  "url": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "edge_info.json",
+      "contentSize": "8055",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/edge_info.json",
+      "encodingFormat": "application/json",
+      "sha256": "e19e66ee14b1be595a46481a2f2fc9beb56da2e491b67cf4da27a6c85978d5fd"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "metadata.json",
+      "contentSize": "9980",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/metadata/metadata.json",
+      "encodingFormat": "application/json",
+      "sha256": "1d943dd930b180463311b9a47ac027d13058499b831bc96bf47b149b6d1519f8"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "4.csv",
+      "contentSize": "37939",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GPS/4.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "34cb8ad0cc8fa238b7d5ad12142ea94af293825594fd3bca45f74e595c739f2a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "0.csv",
+      "contentSize": "37920",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GPS/0.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "08aeaf7cd1bb021ec8be19ca706e5f220fe2b9d66656735023462bb3ec63a4bd"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "1.csv",
+      "contentSize": "37953",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GPS/1.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "713750a7e3c677fee3d3f040ecaf99f985d960cf790c9736deb4b53a24c9d87d"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "3.csv",
+      "contentSize": "37944",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GPS/3.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "036204d2c0ea1f35ce86f352da180a6a0215daf902ffbd14a259a1a520b5ea9a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "4.csv",
+      "contentSize": "37933",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GIN/4.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "288ddadc0a63295600b218c4b498327338eb13dd7cba3fd0f61dfb6dac734751"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "0.csv",
+      "contentSize": "37904",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GIN/0.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "c8c2134779441a1fadb085fe562b7c1d1c86f1495259c98863fa8f94c5bc0877"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_8",
+      "name": "1.csv",
+      "contentSize": "37937",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GIN/1.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "9890f621be351b432ecedb06c52112ad97c3a7cffb3369be9f8cc263783b36b0"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_9",
+      "name": "2.csv",
+      "contentSize": "37931",
+      "contentUrl": "https://huggingface.co/datasets/kaistdata/RDB2G-Bench/resolve/main/RDB2G-Bench/rel-event/user-ignore/GIN/2.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "35a2177f52ba173ebb6313defcf508246dc9501f5dae1337db48de911fc52c9f"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "edge_info",
+      "name": "edge_info",
+      "description": "Records from edge_info.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "edge_info/rel-avito",
+          "name": "rel-avito",
+          "description": "Column 'rel-avito'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rel-avito"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/0",
+              "name": "0",
+              "description": "Field '0'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/0"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/1",
+              "name": "1",
+              "description": "Field '1'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/1"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/10",
+              "name": "10",
+              "description": "Field '10'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/10"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/11",
+              "name": "11",
+              "description": "Field '11'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/11"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/12",
+              "name": "12",
+              "description": "Field '12'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/12"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/13",
+              "name": "13",
+              "description": "Field '13'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/13"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/2",
+              "name": "2",
+              "description": "Field '2'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/2"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/3",
+              "name": "3",
+              "description": "Field '3'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/3"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/4",
+              "name": "4",
+              "description": "Field '4'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/4"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/5",
+              "name": "5",
+              "description": "Field '5'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/6",
+              "name": "6",
+              "description": "Field '6'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/6"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/7",
+              "name": "7",
+              "description": "Field '7'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/7"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/8",
+              "name": "8",
+              "description": "Field '8'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/8"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-avito/9",
+              "name": "9",
+              "description": "Field '9'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-avito/9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "edge_info/rel-event",
+          "name": "rel-event",
+          "description": "Column 'rel-event'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rel-event"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/0",
+              "name": "0",
+              "description": "Field '0'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/0"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/1",
+              "name": "1",
+              "description": "Field '1'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/1"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/2",
+              "name": "2",
+              "description": "Field '2'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/2"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/3",
+              "name": "3",
+              "description": "Field '3'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/3"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/4",
+              "name": "4",
+              "description": "Field '4'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/4"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/5",
+              "name": "5",
+              "description": "Field '5'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/6",
+              "name": "6",
+              "description": "Field '6'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/6"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/7",
+              "name": "7",
+              "description": "Field '7'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/7"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/8",
+              "name": "8",
+              "description": "Field '8'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/8"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-event/9",
+              "name": "9",
+              "description": "Field '9'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-event/9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "edge_info/rel-f1",
+          "name": "rel-f1",
+          "description": "Column 'rel-f1'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rel-f1"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/0",
+              "name": "0",
+              "description": "Field '0'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/0"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/1",
+              "name": "1",
+              "description": "Field '1'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/1"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/10",
+              "name": "10",
+              "description": "Field '10'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/10"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/11",
+              "name": "11",
+              "description": "Field '11'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/11"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/12",
+              "name": "12",
+              "description": "Field '12'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/12"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/13",
+              "name": "13",
+              "description": "Field '13'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/13"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/14",
+              "name": "14",
+              "description": "Field '14'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/14"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/15",
+              "name": "15",
+              "description": "Field '15'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/15"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/2",
+              "name": "2",
+              "description": "Field '2'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/2"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/3",
+              "name": "3",
+              "description": "Field '3'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/3"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/4",
+              "name": "4",
+              "description": "Field '4'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/4"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/5",
+              "name": "5",
+              "description": "Field '5'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/6",
+              "name": "6",
+              "description": "Field '6'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/6"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/7",
+              "name": "7",
+              "description": "Field '7'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/7"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/8",
+              "name": "8",
+              "description": "Field '8'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/8"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-f1/9",
+              "name": "9",
+              "description": "Field '9'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-f1/9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "edge_info/rel-stack",
+          "name": "rel-stack",
+          "description": "Column 'rel-stack'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rel-stack"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/0",
+              "name": "0",
+              "description": "Field '0'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/0"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/1",
+              "name": "1",
+              "description": "Field '1'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/1"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/10",
+              "name": "10",
+              "description": "Field '10'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/10"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/11",
+              "name": "11",
+              "description": "Field '11'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/11"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/12",
+              "name": "12",
+              "description": "Field '12'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/12"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/13",
+              "name": "13",
+              "description": "Field '13'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/13"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/14",
+              "name": "14",
+              "description": "Field '14'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/14"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/15",
+              "name": "15",
+              "description": "Field '15'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/15"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/2",
+              "name": "2",
+              "description": "Field '2'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/2"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/3",
+              "name": "3",
+              "description": "Field '3'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/3"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/4",
+              "name": "4",
+              "description": "Field '4'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/4"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/5",
+              "name": "5",
+              "description": "Field '5'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/6",
+              "name": "6",
+              "description": "Field '6'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/6"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/7",
+              "name": "7",
+              "description": "Field '7'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/7"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/8",
+              "name": "8",
+              "description": "Field '8'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/8"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-stack/9",
+              "name": "9",
+              "description": "Field '9'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-stack/9"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "edge_info/rel-trial",
+          "name": "rel-trial",
+          "description": "Column 'rel-trial'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rel-trial"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/0",
+              "name": "0",
+              "description": "Field '0'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/0"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/1",
+              "name": "1",
+              "description": "Field '1'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/1"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/10",
+              "name": "10",
+              "description": "Field '10'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/10"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/11",
+              "name": "11",
+              "description": "Field '11'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/11"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/12",
+              "name": "12",
+              "description": "Field '12'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/12"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/13",
+              "name": "13",
+              "description": "Field '13'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/13"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/14",
+              "name": "14",
+              "description": "Field '14'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/14"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/15",
+              "name": "15",
+              "description": "Field '15'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/15"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/16",
+              "name": "16",
+              "description": "Field '16'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/16"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/17",
+              "name": "17",
+              "description": "Field '17'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/17"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/18",
+              "name": "18",
+              "description": "Field '18'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/18"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/19",
+              "name": "19",
+              "description": "Field '19'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/19"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/2",
+              "name": "2",
+              "description": "Field '2'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/2"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/3",
+              "name": "3",
+              "description": "Field '3'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/3"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/4",
+              "name": "4",
+              "description": "Field '4'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/4"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/5",
+              "name": "5",
+              "description": "Field '5'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/6",
+              "name": "6",
+              "description": "Field '6'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/6"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/7",
+              "name": "7",
+              "description": "Field '7'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/7"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/8",
+              "name": "8",
+              "description": "Field '8'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/8"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "edge_info/rel-trial/9",
+              "name": "9",
+              "description": "Field '9'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "rel-trial/9"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "metadata",
+      "name": "metadata",
+      "description": "Records from metadata.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "metadata/_context",
+          "name": "@context",
+          "description": "Column '@context'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "@context"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "metadata/_type",
+          "name": "@type",
+          "description": "Column '@type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "@type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "metadata/description",
+          "name": "description",
+          "description": "Column 'description'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "metadata/name",
+          "name": "name",
+          "description": "Column 'name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "metadata/recordSet",
+          "name": "recordSet",
+          "description": "Column 'recordSet'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "recordSet"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "metadata/recordSet/field",
+              "name": "field",
+              "description": "Field 'field'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "source": {
+                "fileObject": {
+                  "@id": "file_1"
+                },
+                "extract": {
+                  "column": "recordSet/field"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "metadata/recordSet/field/dataType",
+                  "name": "dataType",
+                  "description": "Field 'dataType'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_1"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/dataType"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "metadata/recordSet/field/name",
+                  "name": "name",
+                  "description": "Field 'name'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_1"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/name"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "metadata/recordSet/name",
+              "name": "name",
+              "description": "Field 'name'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_1"
+                },
+                "extract": {
+                  "column": "recordSet/name"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GPS__4",
+      "name": "4",
+      "description": "Records from 4.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/params",
+          "name": "params",
+          "description": "Column 'params' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/task",
+          "name": "task",
+          "description": "Column 'task' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__4/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GPS__0",
+      "name": "0",
+      "description": "Records from 0.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/params",
+          "name": "params",
+          "description": "Column 'params' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/task",
+          "name": "task",
+          "description": "Column 'task' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__0/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GPS__1",
+      "name": "1",
+      "description": "Records from 1.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/params",
+          "name": "params",
+          "description": "Column 'params' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/task",
+          "name": "task",
+          "description": "Column 'task' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GPS__1/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "3",
+      "name": "3",
+      "description": "Records from 3.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "3/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 3.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 3.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/params",
+          "name": "params",
+          "description": "Column 'params' from 3.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 3.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 3.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/task",
+          "name": "task",
+          "description": "Column 'task' from 3.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 3.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "3/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 3.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GIN__4",
+      "name": "4",
+      "description": "Records from 4.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/params",
+          "name": "params",
+          "description": "Column 'params' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 4.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/task",
+          "name": "task",
+          "description": "Column 'task' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 4.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__4/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 4.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GIN__0",
+      "name": "0",
+      "description": "Records from 0.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/params",
+          "name": "params",
+          "description": "Column 'params' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 0.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/task",
+          "name": "task",
+          "description": "Column 'task' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 0.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__0/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 0.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "GIN__1",
+      "name": "1",
+      "description": "Records from 1.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/params",
+          "name": "params",
+          "description": "Column 'params' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 1.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/task",
+          "name": "task",
+          "description": "Column 'task' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 1.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "GIN__1/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 1.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "2",
+      "name": "2",
+      "description": "Records from 2.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "2/idx",
+          "name": "idx",
+          "description": "Column 'idx' from 2.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "idx"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/graph",
+          "name": "graph",
+          "description": "Column 'graph' from 2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "graph"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/train_metric",
+          "name": "train_metric",
+          "description": "Column 'train_metric' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "train_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/valid_metric",
+          "name": "valid_metric",
+          "description": "Column 'valid_metric' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "valid_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/test_metric",
+          "name": "test_metric",
+          "description": "Column 'test_metric' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "test_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/params",
+          "name": "params",
+          "description": "Column 'params' from 2.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "params"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/train_time",
+          "name": "train_time",
+          "description": "Column 'train_time' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "train_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/valid_time",
+          "name": "valid_time",
+          "description": "Column 'valid_time' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "valid_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/test_time",
+          "name": "test_time",
+          "description": "Column 'test_time' from 2.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "test_time"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset' from 2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/task",
+          "name": "task",
+          "description": "Column 'task' from 2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "task"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/seed",
+          "name": "seed",
+          "description": "Column 'seed' from 2.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "seed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "2/gnn",
+          "name": "gnn",
+          "description": "Column 'gnn' from 2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "gnn"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

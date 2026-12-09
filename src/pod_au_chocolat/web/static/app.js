@@ -66,11 +66,31 @@
       fileInput.value = "";
       setFiles([]);
       source.value = b.getAttribute("data-id");
-      form.requestSubmit ? form.requestSubmit() : bake();
+      loadExample(b.getAttribute("data-id"));
     });
   });
 
+  var ID_RE = /^[A-Za-z0-9][A-Za-z0-9._-]{0,95}\/[A-Za-z0-9][A-Za-z0-9._-]{0,95}$/;
+
+  // Precomputed result from the eval run. Instant, no model call.
+  function loadExample(id, quiet) {
+    if (!ID_RE.test(id || "")) { showError("Not a dataset id: " + id); return; }
+    errorEl.hidden = true;
+    progress.hidden = true;
+    fetch("/api/example/" + id)
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status === 404 ? "No cached result for " + id + "." : "Server returned " + r.status);
+        return r.json();
+      })
+      .then(function (d) { render(d, quiet); })
+      .catch(function (err) { showError(err.message || "Could not load the example."); });
+  }
+
   form.addEventListener("submit", function (e) { e.preventDefault(); bake(); });
+
+  // ?example=owner/name loads that cached example on page load
+  var qs = new URLSearchParams(window.location.search).get("example");
+  if (qs) { source.value = qs; loadExample(qs, true); }
 
   function startProgress() {
     var t0 = Date.now();
@@ -152,7 +172,7 @@
     parent.appendChild(s);
   }
 
-  function render(d) {
+  function render(d, noScroll) {
     var f = d.filled || {};
     var t = d.timings || {};
 
@@ -170,12 +190,15 @@
     }
     st.appendChild(name);
     statusItem(st, "valid", d.valid ? "yes" : "no", d.valid ? "yes" : "no");
-    statusItem(st, "files", d.files_used + " of " + d.files_total);
+    if (d.files_total != null) statusItem(st, "files", d.files_used + " of " + d.files_total);
     statusItem(st, "card", d.has_card ? "yes" : "none");
-    var parts = ["fetch " + t.fetch_s + "s", "bake " + t.bake_s + "s"];
-    if (t.model_s != null) parts.push("model " + t.model_s + "s");
-    parts.push("total " + t.total_s + "s");
-    statusItem(st, "time", parts.join(", "));
+    if (t.total_s != null) {
+      var parts = ["fetch " + t.fetch_s + "s", "bake " + t.bake_s + "s"];
+      if (t.model_s != null) parts.push("model " + t.model_s + "s");
+      parts.push("total " + t.total_s + "s");
+      statusItem(st, "time", parts.join(", "));
+    }
+    $("cached").hidden = !d.cached;
 
     var me = $("model-error");
     if (d.model_error) { me.textContent = d.model_error; me.hidden = false; }
@@ -233,7 +256,7 @@
     $("log").textContent = (d.validator_log || "").trim() || "(no output)";
 
     result.hidden = false;
-    result.scrollIntoView({ block: "start" });
+    if (!noScroll) result.scrollIntoView({ block: "start" });
   }
 
   function fillText(node, text) {

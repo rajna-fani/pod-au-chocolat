@@ -1,0 +1,1563 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/yuyan-chen/open-insect",
+  "name": "open-insect",
+  "description": "Open\u2011Insect provides metadata for insect images, including URLs, dimensions, and geographic coordinates. The data is organized into in\u2011distribution, out\u2011of\u2011distribution, and auxiliary splits across three regions: Northeastern North America, Western Europe, and Central America. It draws on the AMI dataset for in\u2011distribution samples and GBIF for auxiliary and OOD images, with a special BCI subset of 197 images for realistic open\u2011set testing.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. open-insect [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "insects",
+    "biodiversity",
+    "open-set",
+    "image metadata",
+    "GBIF",
+    "species recognition"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "rai:dataCollection": "The dataset compiles image URLs and metadata from the Global Biodiversity Information Facility (GBIF) and includes in\u2011distribution data from the AMI dataset.",
+  "rai:dataUseCases": "Open\u2011Insect is designed to benchmark open\u2011set recognition of novel insect species for biodiversity monitoring.",
+  "url": "https://huggingface.co/datasets/yuyan-chen/open-insect",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "val_id.csv",
+      "contentSize": "5685861",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/w-europe/val_id.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "1cfe2a063a34e4457904e7ca7c41e830b6143e5baa1538011f2cf4d06e08eb4e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "test_id.csv",
+      "contentSize": "4896060",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/c-america/test_id.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "66670df64d577a61932d69c9c137e911bda197128b411bf95b0ccaf74b262aff"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "val_id.csv",
+      "contentSize": "2441179",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/c-america/val_id.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "1ad5355a45b309ba465960ed2cdcb56d8d9b56e6e7231f51a6ff5f17c655635c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "val_aux.csv",
+      "contentSize": "2403681",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/c-america/val_aux.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "4685026521cd0371be3cc10fba64e23c4db8ccfe1f6b9fa5dfbf7085d1a0ef6b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "train_id.csv",
+      "contentSize": "19476947",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/c-america/train_id.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e66526df6beef58b34f046cfcb9325b114c96a3ec7c23fe9c12ab29236c59692"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "val_id.csv",
+      "contentSize": "5295312",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/ne-america/val_id.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ab76ebf0eada716136844958d76155d593f4c8001812738d168fa6aeef3f35e7"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "val_aux.csv",
+      "contentSize": "5131679",
+      "contentUrl": "https://huggingface.co/datasets/yuyan-chen/open-insect/resolve/main/ne-america/val_aux.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ed193b7e4e60e12faec28a32c48e2c3dec8840468d8461e17b732692b02b5786"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "w-europe__val_id",
+      "name": "val_id",
+      "description": "Records from val_id.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/width",
+          "name": "width",
+          "description": "Column 'width' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/height",
+          "name": "height",
+          "description": "Column 'height' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/id",
+          "name": "id",
+          "description": "Column 'id' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "w-europe__val_id/label",
+          "name": "label",
+          "description": "Column 'label' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "test_id",
+      "name": "test_id",
+      "description": "Records from test_id.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from test_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/width",
+          "name": "width",
+          "description": "Column 'width' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/height",
+          "name": "height",
+          "description": "Column 'height' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from test_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from test_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/id",
+          "name": "id",
+          "description": "Column 'id' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from test_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from test_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from test_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from test_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test_id/label",
+          "name": "label",
+          "description": "Column 'label' from test_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "c-america__val_id",
+      "name": "val_id",
+      "description": "Records from val_id.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/width",
+          "name": "width",
+          "description": "Column 'width' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/height",
+          "name": "height",
+          "description": "Column 'height' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/id",
+          "name": "id",
+          "description": "Column 'id' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_id/label",
+          "name": "label",
+          "description": "Column 'label' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "c-america__val_aux",
+      "name": "val_aux",
+      "description": "Records from val_aux.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/width",
+          "name": "width",
+          "description": "Column 'width' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/height",
+          "name": "height",
+          "description": "Column 'height' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from val_aux.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/id",
+          "name": "id",
+          "description": "Column 'id' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "c-america__val_aux/label",
+          "name": "label",
+          "description": "Column 'label' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "train_id",
+      "name": "train_id",
+      "description": "Records from train_id.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from train_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/width",
+          "name": "width",
+          "description": "Column 'width' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/height",
+          "name": "height",
+          "description": "Column 'height' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from train_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from train_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/id",
+          "name": "id",
+          "description": "Column 'id' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from train_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from train_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from train_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from train_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train_id/label",
+          "name": "label",
+          "description": "Column 'label' from train_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ne-america__val_id",
+      "name": "val_id",
+      "description": "Records from val_id.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/width",
+          "name": "width",
+          "description": "Column 'width' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/height",
+          "name": "height",
+          "description": "Column 'height' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/id",
+          "name": "id",
+          "description": "Column 'id' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from val_id.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from val_id.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from val_id.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_id/label",
+          "name": "label",
+          "description": "Column 'label' from val_id.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ne-america__val_aux",
+      "name": "val_aux",
+      "description": "Records from val_aux.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/image_path",
+          "name": "image_path",
+          "description": "Column 'image_path' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "image_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/width",
+          "name": "width",
+          "description": "Column 'width' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "width"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/height",
+          "name": "height",
+          "description": "Column 'height' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "height"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/fetch_date",
+          "name": "fetch_date",
+          "description": "Column 'fetch_date' from val_aux.csv",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "fetch_date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/coreid",
+          "name": "coreid",
+          "description": "Column 'coreid' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "coreid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/identifier",
+          "name": "identifier",
+          "description": "Column 'identifier' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "identifier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/id",
+          "name": "id",
+          "description": "Column 'id' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/datasetKey",
+          "name": "datasetKey",
+          "description": "Column 'datasetKey' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "datasetKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/speciesKey",
+          "name": "speciesKey",
+          "description": "Column 'speciesKey' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "speciesKey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/decimalLatitude",
+          "name": "decimalLatitude",
+          "description": "Column 'decimalLatitude' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "decimalLatitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/decimalLongitude",
+          "name": "decimalLongitude",
+          "description": "Column 'decimalLongitude' from val_aux.csv",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "decimalLongitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/eventDate",
+          "name": "eventDate",
+          "description": "Column 'eventDate' from val_aux.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ne-america__val_aux/label",
+          "name": "label",
+          "description": "Column 'label' from val_aux.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

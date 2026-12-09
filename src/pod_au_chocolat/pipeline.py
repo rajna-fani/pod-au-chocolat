@@ -44,10 +44,7 @@ def point_at_hub(jsonld: dict, src: Source) -> None:
         if path in src.remote:
             size, sha = src.remote[path]
             d["contentSize"] = str(size)
-            if sha:
-                d["sha256"] = sha
-            else:
-                d.pop("sha256", None)
+            d["sha256"] = sha
 
 
 def summarize(jsonld: dict, limit: int = 40) -> str:

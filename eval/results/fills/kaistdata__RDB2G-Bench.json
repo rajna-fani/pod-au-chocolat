@@ -1,0 +1,23 @@
+{
+  "description": "RDB2G-Bench is a benchmark dataset for evaluating graph neural network models on relational database tasks. It contains experimental results from multiple GNN architectures across several relational database datasets. The data is organized in CSV files with columns for configuration identifiers, graph encodings, performance metrics, model parameters, training times, and task metadata.",
+  "license": "MIT",
+  "keywords": [
+    "graph neural networks",
+    "relational databases",
+    "benchmark",
+    "tabular classification",
+    "tabular regression",
+    "graph-ml"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "RDB2G-Bench is a toolkit for benchmarking graph-based analysis and prediction tasks by converting relational database data into graphs.",
+      "value": "The dataset is created by converting relational database data into graph representations for benchmarking."
+    },
+    "data_use_cases": {
+      "quote": "RDB2G-Bench provides comprehensive performance evaluation data for graph neural network models applied to relational database tasks.",
+      "value": "It is intended for benchmarking graph neural network models on relational database tasks such as classification, regression, and recommendation."
+    }
+  },
+  "rai_dropped": {}
+}

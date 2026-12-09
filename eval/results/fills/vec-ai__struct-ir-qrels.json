@@ -1,0 +1,14 @@
+{
+  "description": "This dataset contains relevance judgments (qrels) for a variety of domains such as academic, finance, human resources, product search, resume search, and LLM agent use cases. Each configuration provides a single split named \"qrel\" with three fields: corpus_id, query_id, and label. The data is organized as JSON Lines files, one per configuration, and is intended for evaluating information retrieval or ranking systems. The dataset is licensed under Apache-2.0.",
+  "license": "apache-2.0",
+  "keywords": [
+    "information retrieval",
+    "qrels",
+    "academic",
+    "finance",
+    "human resources",
+    "product search"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

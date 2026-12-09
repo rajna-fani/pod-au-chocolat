@@ -1,0 +1,14 @@
+{
+  "description": "SWE-rebench is a large-scale dataset of software engineering tasks extracted from GitHub pull requests. It contains over 21,000 issue\u2013pull request pairs from more than 3,400 Python repositories, each with a gold patch, test patch, and environment configuration. The data is organized into two splits, test and filtered, and includes metadata such as repository license, Docker image, and installation instructions. The dataset is intended for training and evaluating LLM-based software engineering agents.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "software engineering",
+    "LLM",
+    "GitHub",
+    "dataset",
+    "tasks",
+    "evaluation"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

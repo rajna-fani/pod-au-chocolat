@@ -5,6 +5,7 @@ Run with: uv run uvicorn pod_au_chocolat.web.app:app
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import shutil
@@ -26,6 +27,8 @@ from ..sources import parse_hf_id
 load_dotenv()
 
 STATIC = Path(__file__).parent / "static"
+EVAL_RESULTS = Path(__file__).resolve().parents[3] / "eval" / "results"
+HF_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$")
 MAX_BYTES = 200 * 1024 * 1024  # applies to the upload and to what a zip expands to
 MAX_ZIP_MEMBERS = 20_000
 CHUNK = 1024 * 1024
@@ -202,3 +205,49 @@ async def bake(
         return JSONResponse(res, status_code=200 if res.get("ok") else 422)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _load_example(owner: str, name: str) -> dict | None:
+    """Rebuild a /api/bake response from the files the eval run wrote."""
+    if not (HF_PART.match(owner) and HF_PART.match(name)) or ".." in owner + name:
+        return None
+    repo = f"{owner}/{name}"
+    stem = f"{owner}__{name}"
+    fill_path = EVAL_RESULTS / "fills" / f"{stem}.json"
+    croissant_path = EVAL_RESULTS / "croissants" / f"{stem}.jsonld"
+    if not (fill_path.is_file() and croissant_path.is_file()):
+        return None
+    try:
+        filled = json.loads(fill_path.read_text())
+        croissant = json.loads(croissant_path.read_text())
+        rows = json.loads((EVAL_RESULTS / "rows.json").read_text())
+    except FileNotFoundError:
+        rows = []
+    except (OSError, ValueError):
+        return None
+    row = next((r for r in rows if r.get("repo") == repo), {})
+    if row and not row.get("ok"):
+        return None
+    return {
+        "ok": True,
+        "cached": True,
+        "name": croissant.get("name") or name,
+        "url": f"https://huggingface.co/datasets/{repo}",
+        "valid": row.get("valid", True),
+        "validator_log": "Validator output is not stored by the eval run. "
+                         f"Recorded result: {'valid' if row.get('valid', True) else 'invalid'}.",
+        "files_total": row.get("files_total"),
+        "files_used": row.get("files_used"),
+        "has_card": row.get("has_card", bool(filled.get("description"))),
+        "filled": filled,
+        "croissant": croissant,
+        "timings": row.get("timings", {}),
+    }
+
+
+@app.get("/api/example/{owner}/{name}")
+async def example(owner: str, name: str) -> JSONResponse:
+    res = await run_in_threadpool(_load_example, owner, name)
+    if res is None:
+        raise HTTPException(404, "No cached example for that dataset.")
+    return JSONResponse(res)

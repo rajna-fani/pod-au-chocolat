@@ -1,0 +1,14 @@
+{
+  "description": "This dataset contains the results of the review paper *Measuring What Matters*, presented at the NeurIPS 2025 Datasets and Benchmarks Track. It includes two CSV files: `included_papers_r2.csv`, which lists papers with fields such as title, summary, link, year, venue, inclusion, modality, and contribution; and `LLM_benchmark_codebook.csv`, which contains a detailed codebook for LLM benchmarks with 72 fields covering bibliographic information, inclusion criteria, task definitions, dataset metadata, and more. The data is organized into two record sets corresponding to these files.",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "LLM",
+    "benchmark",
+    "review",
+    "NeurIPS",
+    "codebook",
+    "dataset"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

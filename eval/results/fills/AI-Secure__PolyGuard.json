@@ -1,0 +1,14 @@
+{
+  "description": "PolyGuard is a large collection of text instances labeled as safe or unsafe for use in safety policy evaluation. The data is grouped by domain (social media, education, HR, finance, law, regulation, code, cyber) and split into safe and unsafe JSONL files. Each record contains a category, original instance, rephrased instance, and a rule reference. The dataset is intended for training and evaluating text classification models on policy compliance.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "safety",
+    "guardrails",
+    "policy",
+    "text-classification",
+    "multi-domain",
+    "dataset"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

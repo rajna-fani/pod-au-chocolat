@@ -27,6 +27,8 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.nw { white-space: nowrap; }
 
 html { -webkit-text-size-adjust: 100%; }
 
@@ -79,6 +81,25 @@ h2 {
   margin: 32px 0 8px;
   padding-bottom: 4px;
   border-bottom: 1px solid var(--rule);
+}
+
+/* how it works */
+.how {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px 20px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.how li { display: flex; gap: 8px; align-items: baseline; }
+.how .n { color: var(--crust); font-size: 0.7rem; font-weight: 600; flex: none; }
+@media (min-width: 760px) {
+  .how { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* input row */
@@ -189,9 +210,10 @@ input[type="text"]:focus { outline: none; border-bottom-color: var(--crust); }
   gap: 4px 22px;
 }
 .ticket b { font-weight: 600; }
-.ticket .name { font-size: 0.95rem; color: var(--ink); width: 100%; }
+.ticket .name { font-size: 0.95rem; color: var(--ink); width: 100%; overflow-wrap: anywhere; }
 .yes { color: var(--ok); }
 .no { color: var(--bad); }
+.cached { margin: 20px 0 -12px; color: var(--crust); font-size: 0.68rem; letter-spacing: 0.04em; }
 .quiet { color: var(--ink-2); margin: 8px 0 0; }
 
 .filled { margin: 0; display: grid; grid-template-columns: 1fr; }
@@ -271,5 +293,7 @@ input[type="text"]:focus { outline: none; border-bottom-color: var(--crust); }
 .log .json { max-height: 240px; margin-top: 8px; white-space: pre-wrap; }
 
 .foot { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 0.7rem; }
+.foot a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.foot a:hover { color: var(--crust); }
 
 .mark { width: 0.9em; height: 0.9em; vertical-align: -0.08em; margin-right: 0.3em; }

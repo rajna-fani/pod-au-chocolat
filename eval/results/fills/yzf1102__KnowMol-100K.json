@@ -1,0 +1,19 @@
+{
+  "description": "KnowMol-100K is a collection of 100,000 molecules, each represented in JSON with detailed annotations. Each entry includes identifiers from PubChem, chemical names, SMILES, SELFIES, atom mappings, functional group mappings, and textual descriptions of structure and properties. The data is organized per molecule, providing multi-level information for cheminformatics research.",
+  "license": "MIT",
+  "keywords": [
+    "chemistry",
+    "molecules",
+    "cheminformatics",
+    "JSON",
+    "annotations",
+    "PubChem"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "We design an elaborate pipeline with high-quality databases and tools, including PubChem databases, an open-source toolkit for cheminformatics, RDKit, and the powerful multi-modal large language model GPT-4o, to construct multi-level annotations from four fundamental factors: atoms, functional groups, molecular structures, and molecular properties.",
+      "value": "The dataset was compiled using a pipeline that pulls data from PubChem, processes it with RDKit, and augments it with GPT\u20114o\u2011generated annotations for atoms, functional groups, structures, and properties."
+    }
+  },
+  "rai_dropped": {}
+}

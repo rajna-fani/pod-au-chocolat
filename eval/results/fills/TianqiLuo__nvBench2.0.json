@@ -1,0 +1,14 @@
+{
+  "description": "This dataset contains natural language queries paired with table schemas, step-by-step reasoning, and gold answers. It is split into training, development, and test sets, each stored as Parquet files. The dataset is intended for training and evaluating models that translate natural language into structured queries or reasoning steps.",
+  "license": "",
+  "keywords": [
+    "natural language",
+    "table schema",
+    "reasoning steps",
+    "gold answer",
+    "parquet",
+    "question answering"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

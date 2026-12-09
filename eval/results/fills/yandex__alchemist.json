@@ -1,0 +1,23 @@
+{
+  "description": "Alchemist is a compact dataset of 3,350 image\u2011text pairs curated for supervised fine\u2011tuning of pre\u2011trained text\u2011to\u2011image generative models. Each entry contains a unique image key, a download URL, and a user\u2011like prompt. The data was derived from a large web\u2011scraped pool and filtered for quality, safety, and aesthetic appeal. It is intended to improve the aesthetic quality and complexity of generated images while preserving diversity.",
+  "license": "apache-2.0",
+  "keywords": [
+    "text-to-image",
+    "fine-tuning",
+    "image-text",
+    "dataset",
+    "diffusion",
+    "quality"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "We started with an initial pool of approximately 10 billion web-scraped images.",
+      "value": "The dataset was assembled from a massive web\u2011scraped collection of about 10\u202fbillion images, which were then filtered for safety, resolution, and visual quality."
+    },
+    "data_use_cases": {
+      "quote": "The Alchemist dataset is designed for supervised fine-tuning of text-to-image models.",
+      "value": "It is intended to serve as a high\u2011quality, small\u2011scale training set for fine\u2011tuning pre\u2011trained text\u2011to\u2011image generative models."
+    }
+  },
+  "rai_dropped": {}
+}

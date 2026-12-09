@@ -1,0 +1,14 @@
+{
+  "description": "This dataset is a graph-ML collection focused on materials and molecules, tagged with mlip. It is organized in a croissant JSON file that defines record sets and metadata fields. The data is intended for machine learning applications involving interatomic potentials. The file structure includes a single croissant.json with 11 fields describing the dataset.",
+  "license": "apache-2.0",
+  "keywords": [
+    "graph-ml",
+    "materials",
+    "molecules",
+    "mlip",
+    "potentials",
+    "croissant"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

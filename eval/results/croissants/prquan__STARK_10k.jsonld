@@ -1,0 +1,575 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/prquan/STARK_10k",
+  "name": "STARK_10k",
+  "description": "STARK is a spatial\u2011temporal reasoning benchmark for large language models. It contains 25 tasks and over 10,000 challenge instances organized into three levels of reasoning complexity. The data simulates sensor readings and field variables from real and synthetic sources, and answers are open\u2011ended. The benchmark is designed to evaluate both direct question answering and code generation capabilities.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. STARK_10k [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "spatial-temporal",
+    "reasoning",
+    "benchmark",
+    "cyber-physical",
+    "sensor",
+    "LLM"
+  ],
+  "license": "https://opensource.org/licenses/BSD-3-Clause",
+  "rai:dataCollection": "The benchmark simulates real\u2011world sensor data and field variables, drawing from both real and synthetic sources.",
+  "rai:dataUseCases": "Intended for evaluating LLMs and LRMs on spatial\u2011temporal tasks, including localization, tracking, relationship inference, and navigation.",
+  "url": "https://huggingface.co/datasets/prquan/STARK_10k",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "354.csv",
+      "contentSize": "664",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/354.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ef0e127f26e1bd65b80899c94bfa84c2ab0bd9bede0c70645f972bdeeaabe8f2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "387.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/387.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "05ada7b47e3570a6368a870edb78053336abb31d4129671aa912874233eb93bc"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "353.csv",
+      "contentSize": "664",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/353.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "b8859a8c790f017886e67e362ac8b5577f7c8fdae2569dd09091d97653ea1f0b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "404.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/404.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "c819b5e6de60f24b619ba8c2d6558b7f44d158affbdb9851d00e746afdc3e1b4"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "388.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/388.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "b0a67322001db30eb144e7803f171d2db9c3da4ae2837c0a61ba728008795897"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "405.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/405.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "d3bb3acbb8526d944883c9e741b2130fadccbd1c7a0f581a5d5707d14771deda"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "370.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/370.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e5189018b7d7ff023a6c2efa8cc027ac174b2db4b11baf7046ca97d1efe0d325"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "371.csv",
+      "contentSize": "665",
+      "contentUrl": "https://huggingface.co/datasets/prquan/STARK_10k/resolve/main/landmark_questions/371.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "83ea48598807467d52ec7a3f0a28aebb0db549c437577b7a9eda61618574a910"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "354",
+      "name": "354",
+      "description": "Records from 354.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "354/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 354.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "354/query",
+          "name": "query",
+          "description": "Column 'query' from 354.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "354/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 354.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "387",
+      "name": "387",
+      "description": "Records from 387.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "387/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 387.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "387/query",
+          "name": "query",
+          "description": "Column 'query' from 387.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "387/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 387.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "353",
+      "name": "353",
+      "description": "Records from 353.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "353/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 353.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "353/query",
+          "name": "query",
+          "description": "Column 'query' from 353.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "353/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 353.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "404",
+      "name": "404",
+      "description": "Records from 404.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "404/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 404.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "404/query",
+          "name": "query",
+          "description": "Column 'query' from 404.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "404/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 404.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "388",
+      "name": "388",
+      "description": "Records from 388.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "388/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 388.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "388/query",
+          "name": "query",
+          "description": "Column 'query' from 388.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "388/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 388.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "405",
+      "name": "405",
+      "description": "Records from 405.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "405/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 405.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "405/query",
+          "name": "query",
+          "description": "Column 'query' from 405.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "405/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 405.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "370",
+      "name": "370",
+      "description": "Records from 370.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "370/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 370.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "370/query",
+          "name": "query",
+          "description": "Column 'query' from 370.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "370/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 370.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "371",
+      "name": "371",
+      "description": "Records from 371.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "371/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from 371.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "371/query",
+          "name": "query",
+          "description": "Column 'query' from 371.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "371/answer",
+          "name": "answer",
+          "description": "Column 'answer' from 371.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -20,6 +20,13 @@
   <p class="sub">Give it a dataset. Get back Croissant JSON-LD that passes the validator, with every responsible AI field backed by a quote from the dataset card.</p>
 </header>
 
+<ol class="how" aria-label="How it works">
+  <li><span class="n mono">01</span><span>Fetch a sample of the dataset and its card.</span></li>
+  <li><span class="n mono">02</span><span>Bake the structure with croissant-baker.</span></li>
+  <li><span class="n mono">03</span><span>Fill text fields with <span class="nw">gpt-oss-20b</span> on Runpod Serverless.</span></li>
+  <li><span class="n mono">04</span><span>Keep only fields with a matching quote, then validate.</span></li>
+</ol>
+
 <section class="order" aria-label="Dataset input">
   <form id="form" autocomplete="off">
     <div class="row">
@@ -37,10 +44,10 @@
       <button id="bake" type="submit" class="bake">Bake</button>
     </div>
     <p class="examples mono">
-      try
-      <button type="button" class="ex" data-id="THU-KEG/AgentIF">THU-KEG/AgentIF</button>
-      <button type="button" class="ex" data-id="smmile/SMMILE">smmile/SMMILE</button>
+      or open a cached result
+      <button type="button" class="ex" data-id="Xinran0906/CineTechBench">Xinran0906/CineTechBench</button>
       <button type="button" class="ex" data-id="xuan-liu/FGBench">xuan-liu/FGBench</button>
+      <button type="button" class="ex" data-id="yandex/alchemist">yandex/alchemist</button>
     </p>
     <p class="note">Uploads are processed and deleted. Nothing is stored. Limit 200 MB.</p>
   </form>
@@ -57,6 +64,7 @@
 <section id="error" class="error" hidden role="alert"></section>
 
 <section id="result" class="result" hidden>
+  <p id="cached" class="cached mono" hidden>cached from the eval run</p>
   <div class="ticket mono" id="status"></div>
   <p id="model-error" class="quiet mono" hidden></p>
 
@@ -96,7 +104,7 @@
 </section>
 
 <footer class="foot mono muted">
-  structure by croissant-baker. text fields by gpt-oss-20b on Runpod Serverless.
+  Built for the Runpod booth hackathon, NeurIPS 2026. Code on <a href="https://github.com/rajna-fani/pod-au-chocolat" rel="noopener">GitHub</a>. Structure by <a href="https://github.com/MIT-LCP/croissant-baker" rel="noopener">croissant-baker</a>.
 </footer>
 
 </main>

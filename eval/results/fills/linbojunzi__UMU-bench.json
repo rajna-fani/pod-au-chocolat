@@ -1,0 +1,14 @@
+{
+  "description": "The UMU-bench dataset contains image and text data for evaluating multimodal models. It is organized into several configurations such as Full_Set, Real_Person_Set, and various forget/retain splits, each providing a train split stored as parquet files. Each record includes an ID, an image, a biography, and several question\u2011answer or classification fields. The dataset is available under a CC\u2011BY\u20114.0 license.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "multimodal",
+    "image",
+    "text",
+    "question-answer",
+    "classification",
+    "benchmark"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

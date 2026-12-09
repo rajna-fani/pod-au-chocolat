@@ -1,14 +1,16 @@
 """Run pod-au-chocolat on the 25 NeurIPS 2025 Datasets & Benchmarks picks.
 
-The picks and the producer-authored Croissants come from the croissant-baker
-evaluation (eval/neurips_2025, MIT license). For each dataset we record:
+The picks and the Croissant files linked from each paper come from the croissant-baker
+evaluation (eval/neurips_2025, MIT license). 24 of those 25 files are the ones Hugging
+Face generates automatically. For each dataset we record:
   - does the final Croissant pass the validator
   - license: does ours match the license on the Hugging Face repo
-  - RAI: how many fields the producer Croissant has, how many we keep (quote found
+  - RAI: how many fields the paper's Croissant has, how many we keep (quote found
     in the card) and how many we drop (no quote found)
 
     uv run python eval/run.py              # all 25, writes eval/results/
     uv run python eval/run.py --limit 3    # quick pass
+    uv run python eval/run.py --max-mb 40  # the run reported in the README
 """
 
 from __future__ import annotations
@@ -17,6 +19,7 @@ import argparse
 import json
 import re
 import shutil
+import statistics
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -108,19 +111,47 @@ def summarize(rows: list[dict]) -> dict:
         "rai_fields_dropped": sum(r["rai_dropped"] for r in ok),
         "license_checked": len(lic),
         "license_match": sum(r["license_match"] for r in lic),
-        "median_total_s": sorted(r["timings"]["total_s"] for r in ok)[len(ok) // 2] if ok else None,
+        "median_total_s": (round(statistics.median(r["timings"]["total_s"] for r in ok), 1)
+                           if ok else None),
     }
+
+
+def small_enough(repo: str, max_mb: int) -> bool:
+    """True when every file type in the repo has a file under max_mb (CSV/JSONL always pass)."""
+    from huggingface_hub import HfApi
+
+    from pod_au_chocolat.sources import DATA_EXTS, HEAD_EXTS
+
+    try:
+        info = HfApi().dataset_info(repo, files_metadata=True)
+    except Exception:
+        return True  # let the run report gated or missing repos
+    smallest = {}
+    for s in info.siblings or []:
+        ext = Path(s.rfilename).suffix.lower()
+        if ext in DATA_EXTS and ext not in HEAD_EXTS:
+            smallest[ext] = min(smallest.get(ext, 1e18), s.size or 0)
+    return all(v <= max_mb * 1_000_000 for v in smallest.values())
 
 
 def main() -> None:
     load_dotenv()
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--out", help="results folder (default eval/results)")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--max-mb", type=int, help="quick run: skip repos whose smallest file of a "
+                    "type is bigger than this")
     a = ap.parse_args()
+    global OUT
+    if a.out:
+        OUT = Path(a.out)
 
     picks = json.loads((HERE / "picks.json").read_text())["unique_datasets"][: a.limit]
-    OUT.mkdir(exist_ok=True)
+    if a.max_mb:
+        picks = [p for p in picks if small_enough(p["repo"], a.max_mb)]
+        print(f"quick run: {len(picks)} datasets with files under {a.max_mb} MB", flush=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     rows = []
     with ThreadPoolExecutor(a.workers) as pool:
         futs = {pool.submit(one, p): p for p in picks}

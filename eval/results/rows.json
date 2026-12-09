@@ -1,0 +1,451 @@
+[
+  {
+    "repo": "AI-Secure/PolyGuard",
+    "name": "PolyGuard / GuardSet-X",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-4.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 16,
+    "files_total": 132,
+    "timings": {
+      "fetch_s": 42.5,
+      "bake_s": 0.9,
+      "model_s": 7.2,
+      "total_s": 52.3
+    }
+  },
+  {
+    "repo": "ambean/construct-validity-review",
+    "name": "ConstructValidity",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-sa-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-SA-4.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 2,
+    "files_total": 2,
+    "timings": {
+      "fetch_s": 12.6,
+      "bake_s": 1.0,
+      "model_s": 6.6,
+      "total_s": 21.8
+    }
+  },
+  {
+    "repo": "atomind/mlip-arena",
+    "name": "MLIP-Arena",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "apache-2.0",
+    "valid": true,
+    "has_card": true,
+    "license": "apache-2.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 1,
+    "files_total": 1,
+    "timings": {
+      "fetch_s": 3.6,
+      "bake_s": 0.9,
+      "model_s": 8.9,
+      "total_s": 15.0
+    }
+  },
+  {
+    "repo": "ClawCardMirror/MS-Bench",
+    "name": "MS-Bench",
+    "ok": false,
+    "producer_rai": 0,
+    "hf_license": "mit",
+    "stage": "unsupported",
+    "error": "unsupported: Error: No supported files found in the dataset\n"
+  },
+  {
+    "repo": "colabfit/carbon-24_unique",
+    "name": "Carbon-24",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-4.0",
+    "license_match": true,
+    "rai_kept": 1,
+    "rai_dropped": 1,
+    "rai_fields": [
+      "data_collection"
+    ],
+    "files_used": 16,
+    "files_total": 18,
+    "timings": {
+      "fetch_s": 84.9,
+      "bake_s": 1.0,
+      "model_s": 11.6,
+      "total_s": 99.4
+    }
+  },
+  {
+    "repo": "Efficient-Large-Model/worldmodelbench",
+    "name": "WorldModelBench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "",
+    "valid": true,
+    "has_card": false,
+    "license": "",
+    "license_match": false,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 10,
+    "files_total": 352,
+    "timings": {
+      "fetch_s": 63.4,
+      "bake_s": 1.0,
+      "total_s": 65.9
+    }
+  },
+  {
+    "repo": "gtfintechlab/all_annotated_sentences_25000",
+    "name": "CB-annotated",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-nc-sa-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "license_match": true,
+    "rai_kept": 1,
+    "rai_dropped": 2,
+    "rai_fields": [
+      "data_use_cases"
+    ],
+    "files_used": 9,
+    "files_total": 10,
+    "timings": {
+      "fetch_s": 69.7,
+      "bake_s": 1.0,
+      "model_s": 10.6,
+      "total_s": 82.8
+    }
+  },
+  {
+    "repo": "kaistdata/RDB2G-Bench",
+    "name": "RDB2G-Bench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "mit",
+    "valid": true,
+    "has_card": true,
+    "license": "MIT",
+    "license_match": true,
+    "rai_kept": 2,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection",
+      "data_use_cases"
+    ],
+    "files_used": 10,
+    "files_total": 233,
+    "timings": {
+      "fetch_s": 17.3,
+      "bake_s": 1.1,
+      "model_s": 12.8,
+      "total_s": 32.9
+    }
+  },
+  {
+    "repo": "linbojunzi/UMU-bench",
+    "name": "UMU-Bench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "cc-by-4.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 4,
+    "files_total": 8,
+    "timings": {
+      "fetch_s": 180.0,
+      "bake_s": 1.0,
+      "model_s": 9.2,
+      "total_s": 191.8
+    }
+  },
+  {
+    "repo": "llooss/UniHG",
+    "name": "UniHG",
+    "ok": false,
+    "producer_rai": 0,
+    "hf_license": "",
+    "stage": "unsupported",
+    "error": "unsupported: Error: No supported files found in the dataset\n"
+  },
+  {
+    "repo": "NathanGavenski/Labyrinth-v0_5x5",
+    "name": "Labyrinth",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "mit",
+    "valid": true,
+    "has_card": true,
+    "license": "MIT",
+    "license_match": true,
+    "rai_kept": 1,
+    "rai_dropped": 1,
+    "rai_fields": [
+      "data_use_cases"
+    ],
+    "files_used": 1,
+    "files_total": 1,
+    "timings": {
+      "fetch_s": 4.1,
+      "bake_s": 0.9,
+      "model_s": 14.5,
+      "total_s": 21.2
+    }
+  },
+  {
+    "repo": "nebius/SWE-rebench",
+    "name": "SWE-rebench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-4.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 1,
+    "files_total": 3,
+    "timings": {
+      "fetch_s": 127.9,
+      "bake_s": 1.0,
+      "model_s": 11.8,
+      "total_s": 142.3
+    }
+  },
+  {
+    "repo": "prquan/STARK_10k",
+    "name": "STARK-10k",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "bsd-3-clause",
+    "valid": true,
+    "has_card": true,
+    "license": "BSD-3-Clause",
+    "license_match": true,
+    "rai_kept": 2,
+    "rai_dropped": 1,
+    "rai_fields": [
+      "data_collection",
+      "data_use_cases"
+    ],
+    "files_used": 8,
+    "files_total": 14552,
+    "timings": {
+      "fetch_s": 23.5,
+      "bake_s": 0.9,
+      "model_s": 12.0,
+      "total_s": 37.9
+    }
+  },
+  {
+    "repo": "Shelton1013/SwitchLingua_text",
+    "name": "SwitchLingua",
+    "ok": false,
+    "producer_rai": 0,
+    "hf_license": "cc-by-nc-4.0",
+    "stage": "gated",
+    "error": "gated: 401 Client Error. (Request ID: Root=1-6b18b235-4ce04ba631dd75e642c24f4f;38334247-b8ae-4724-b615-e0226a14011f)"
+  },
+  {
+    "repo": "TianqiLuo/nvBench2.0",
+    "name": "nvBench2.0",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "",
+    "valid": true,
+    "has_card": true,
+    "license": "",
+    "license_match": false,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 4,
+    "files_total": 4,
+    "timings": {
+      "fetch_s": 38.5,
+      "bake_s": 1.0,
+      "model_s": 4.6,
+      "total_s": 45.8
+    }
+  },
+  {
+    "repo": "vec-ai/struct-ir-qrels",
+    "name": "SSRB",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "apache-2.0",
+    "valid": true,
+    "has_card": true,
+    "license": "apache-2.0",
+    "license_match": true,
+    "rai_kept": 0,
+    "rai_dropped": 0,
+    "rai_fields": [],
+    "files_used": 8,
+    "files_total": 198,
+    "timings": {
+      "fetch_s": 56.8,
+      "bake_s": 0.9,
+      "model_s": 10.4,
+      "total_s": 69.8
+    }
+  },
+  {
+    "repo": "Xinran0906/CineTechBench",
+    "name": "CineTechBench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-nc-nd-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-NC-ND-4.0",
+    "license_match": true,
+    "rai_kept": 3,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection",
+      "data_limitations",
+      "data_use_cases"
+    ],
+    "files_used": 6,
+    "files_total": 6,
+    "timings": {
+      "fetch_s": 36.9,
+      "bake_s": 0.9,
+      "model_s": 13.8,
+      "total_s": 53.3
+    }
+  },
+  {
+    "repo": "xuan-liu/FGBench",
+    "name": "FGBench",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "mit",
+    "valid": true,
+    "has_card": true,
+    "license": "MIT",
+    "license_match": true,
+    "rai_kept": 2,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection",
+      "data_use_cases"
+    ],
+    "files_used": 2,
+    "files_total": 2,
+    "timings": {
+      "fetch_s": 49.8,
+      "bake_s": 0.9,
+      "model_s": 12.9,
+      "total_s": 65.3
+    }
+  },
+  {
+    "repo": "yandex/alchemist",
+    "name": "Alchemist",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "apache-2.0",
+    "valid": true,
+    "has_card": true,
+    "license": "apache-2.0",
+    "license_match": true,
+    "rai_kept": 2,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection",
+      "data_use_cases"
+    ],
+    "files_used": 2,
+    "files_total": 2,
+    "timings": {
+      "fetch_s": 12.2,
+      "bake_s": 0.9,
+      "model_s": 7.6,
+      "total_s": 22.3
+    }
+  },
+  {
+    "repo": "yuyan-chen/open-insect",
+    "name": "Open-Insect",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "cc-by-nc-sa-4.0",
+    "valid": true,
+    "has_card": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "license_match": true,
+    "rai_kept": 2,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection",
+      "data_use_cases"
+    ],
+    "files_used": 7,
+    "files_total": 24,
+    "timings": {
+      "fetch_s": 32.0,
+      "bake_s": 0.9,
+      "model_s": 9.1,
+      "total_s": 43.6
+    }
+  },
+  {
+    "repo": "yzf1102/KnowMol-100K",
+    "name": "KnowMol-100K",
+    "ok": true,
+    "producer_rai": 0,
+    "hf_license": "mit",
+    "valid": true,
+    "has_card": true,
+    "license": "MIT",
+    "license_match": true,
+    "rai_kept": 1,
+    "rai_dropped": 0,
+    "rai_fields": [
+      "data_collection"
+    ],
+    "files_used": 1,
+    "files_total": 1,
+    "timings": {
+      "fetch_s": 22.3,
+      "bake_s": 1.0,
+      "model_s": 10.8,
+      "total_s": 35.6
+    }
+  }
+]
