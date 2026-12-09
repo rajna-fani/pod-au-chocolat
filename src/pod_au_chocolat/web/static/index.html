@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pod-au-chocolat</title>
+<meta name="description" content="Turn a dataset into validated Croissant metadata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="page">
+
+<header class="masthead">
+  <p class="kicker mono">Croissant metadata, baked to order</p>
+  <h1>pod-au-chocolat</h1>
+  <p class="sub">Give it a dataset. Get back Croissant JSON-LD that passes the validator, with every responsible AI field backed by a quote from the dataset card.</p>
+</header>
+
+<section class="order" aria-label="Dataset input">
+  <form id="form" autocomplete="off">
+    <div class="row">
+      <label class="field">
+        <span class="label mono">Hugging Face dataset</span>
+        <input id="source" name="source" type="text" placeholder="owner/name" spellcheck="false">
+      </label>
+      <div class="field">
+        <span class="label mono">or files</span>
+        <label id="drop" class="drop" tabindex="0">
+          <input id="files" type="file" multiple hidden>
+          <span id="drop-text">drop files or a .zip, or click</span>
+        </label>
+      </div>
+      <button id="bake" type="submit" class="bake">Bake</button>
+    </div>
+    <p class="examples mono">
+      try
+      <button type="button" class="ex" data-id="THU-KEG/AgentIF">THU-KEG/AgentIF</button>
+      <button type="button" class="ex" data-id="smmile/SMMILE">smmile/SMMILE</button>
+      <button type="button" class="ex" data-id="xuan-liu/FGBench">xuan-liu/FGBench</button>
+    </p>
+    <p class="note">Uploads are processed and deleted. Nothing is stored. Limit 200 MB.</p>
+  </form>
+</section>
+
+<section id="progress" class="progress mono" hidden aria-live="polite">
+  <span id="elapsed">0s</span>
+  <ol class="stages">
+    <li>fetch</li><li>bake</li><li>fill</li><li>check</li><li>validate</li>
+  </ol>
+  <span id="progress-note" class="muted"></span>
+</section>
+
+<section id="error" class="error" hidden role="alert"></section>
+
+<section id="result" class="result" hidden>
+  <div class="ticket mono" id="status"></div>
+  <p id="model-error" class="quiet mono" hidden></p>
+
+  <h2>Filled fields</h2>
+  <dl class="filled">
+    <dt class="mono">description</dt><dd id="f-description"></dd>
+    <dt class="mono">license</dt><dd id="f-license" class="mono"></dd>
+    <dt class="mono">keywords</dt><dd id="f-keywords" class="mono"></dd>
+  </dl>
+
+  <h2>Responsible AI fields</h2>
+  <p class="muted small">Each kept field cites the sentence in the dataset card that supports it.</p>
+  <table class="rai" id="rai">
+    <thead><tr><th class="mono">field</th><th>value and source</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="rai-empty" class="muted small" hidden>No field had a matching quote in the card.</p>
+
+  <details id="dropped" class="dropped" hidden>
+    <summary class="mono"></summary>
+    <ul></ul>
+  </details>
+
+  <div class="json-head">
+    <h2>croissant.jsonld</h2>
+    <div class="actions">
+      <button type="button" id="copy" class="small-btn mono">Copy</button>
+      <button type="button" id="download" class="small-btn mono">Download</button>
+    </div>
+  </div>
+  <pre id="json" class="json mono" tabindex="0"></pre>
+
+  <details class="log">
+    <summary class="mono">validator output</summary>
+    <pre id="log" class="json mono"></pre>
+  </details>
+</section>
+
+<footer class="foot mono muted">
+  structure by croissant-baker. text fields by gpt-oss-20b on Runpod Serverless.
+</footer>
+
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
