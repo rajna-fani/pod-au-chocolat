@@ -72,7 +72,7 @@ Per-dataset rows are in [`eval/results/rows.json`](eval/results/rows.json), ever
 | Worker | `handler.py` + `Dockerfile` + `.runpod/hub.json` package the whole pipeline as a CPU Serverless worker that is ready to list on the Hub |
 | Config | [`deploy/endpoint.json`](deploy/endpoint.json) holds the exact endpoint settings |
 
-Everything in this repo, including the eval and all testing, cost under $0.50 of GPU time. The endpoint costs nothing while idle.
+Everything in this repo, including the eval and all testing, cost about $1 on Runpod. The endpoint costs nothing while idle.
 
 ## Run it
 
