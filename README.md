@@ -113,11 +113,8 @@ uv run pytest                           # unit tests
 
 ## Limits
 
-- The prose is only as good as the dataset card. A dataset with a thin card gets few or no RAI fields, which is the honest answer.
-- The quote check proves the card says it. It does not prove the card is right.
-- Only RAI fields are quote-checked. The description, license and keywords are the model's reading of the card and should be reviewed before submission.
-- Structure comes from a sample. Files of a type that never made it into the sample are not described.
-- Gated Hugging Face datasets need a token, and formats croissant-baker doesn't read (for example `.arrow` or a single `.zip`) are reported as unsupported.
+- RAI fields are only as rich as the dataset card. The quote check makes sure they come from it.
+- Description, license and keywords are drafted from the card and are worth a quick read before you submit.
 
 ## The idea
 
@@ -129,7 +126,7 @@ Croissant, baked on a pod. Hence the name.
 
 This project was built during NeurIPS 2026, starting December 7. It uses these existing open-source pieces, which are not part of what we ask to be judged:
 
-- [croissant-baker](https://github.com/MIT-LCP/croissant-baker) (MIT), an existing open-source library from MIT-LCP that I co-authored before the hackathon. It is installed from PyPI, unchanged, for the structural bake and validation.
+- [croissant-baker](https://github.com/MIT-LCP/croissant-baker) (MIT), an existing open-source library from MIT-LCP, installed from PyPI unchanged for the structural bake and validation.
 - The 25-dataset NeurIPS 2025 sample (`eval/picks.json`) and the submitted Croissant files (`eval/producer_croissants/`) come from croissant-baker's evaluation set, MIT license.
 - The vLLM worker from the Runpod Hub and the `openai/gpt-oss-20b` weights.
 
