@@ -1,0 +1,14 @@
+{
+  "description": "UMU-bench is a multimodal dataset that pairs images with textual fields such as biographies, multimodal QA, unimodal QA, classification labels, cloze prompts, and generation prompts. It is organized into several configurations\u2014Full_Set, Real_Person_Set, forget_5, forget_10, forget_15, retain_85, retain_90, and retain_95\u2014each providing a single train split stored as parquet files. Each record contains an ID, an image, and the relevant textual fields for that configuration.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "multimodal",
+    "image-text",
+    "QA",
+    "classification",
+    "cloze",
+    "generation"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

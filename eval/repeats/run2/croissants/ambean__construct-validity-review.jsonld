@@ -1,0 +1,1308 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/ambean/construct-validity-review",
+  "name": "construct-validity-review",
+  "description": "This dataset contains the results of the review paper *Measuring What Matters*, presented at the NeurIPS 2025 Datasets and Benchmarks Track. It includes two CSV files: `included_papers_r2.csv`, which lists papers with fields such as title, summary, link, year, venue, inclusion, modality, and contribution; and `LLM_benchmark_codebook.csv`, which contains a detailed codebook with 72 fields covering bibliographic information, inclusion criteria, task definitions, dataset metadata, and more.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "citeAs": "Unknown. construct-validity-review [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "NeurIPS",
+    "LLM",
+    "benchmark",
+    "review",
+    "dataset",
+    "codebook"
+  ],
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://huggingface.co/datasets/ambean/construct-validity-review",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "included_papers_r2.csv",
+      "contentSize": "3070941",
+      "contentUrl": "https://huggingface.co/datasets/ambean/construct-validity-review/resolve/main/included_papers_r2.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "9e405598cd4b6fa5857867567550031648a6b2806afa625a30209da076b13cdb"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "LLM_benchmark_codebook.csv",
+      "contentSize": "1380910",
+      "contentUrl": "https://huggingface.co/datasets/ambean/construct-validity-review/resolve/main/LLM_benchmark_codebook.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "59fc1f819489b23d9d3125080306504999559e6372e42a15b3013e84fe09957f"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "included_papers_r2",
+      "name": "included_papers_r2",
+      "description": "Records from included_papers_r2.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/title",
+          "name": "title",
+          "description": "Column 'title' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/summary",
+          "name": "summary",
+          "description": "Column 'summary' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/link",
+          "name": "link",
+          "description": "Column 'link' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "link"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/year",
+          "name": "year",
+          "description": "Column 'year' from included_papers_r2.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/venue",
+          "name": "venue",
+          "description": "Column 'venue' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "venue"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/inclusion",
+          "name": "inclusion",
+          "description": "Column 'inclusion' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "inclusion"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/modality",
+          "name": "modality",
+          "description": "Column 'modality' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "modality"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "included_papers_r2/contribution",
+          "name": "contribution",
+          "description": "Column 'contribution' from included_papers_r2.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "contribution"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "LLM_benchmark_codebook",
+      "name": "LLM_benchmark_codebook",
+      "description": "Records from LLM_benchmark_codebook.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/bibkey",
+          "name": "bibkey",
+          "description": "Column 'bibkey' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "bibkey"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/title",
+          "name": "title",
+          "description": "Column 'title' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/inclusion",
+          "name": "inclusion",
+          "description": "Column 'inclusion' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "inclusion"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/exclusion_criteria",
+          "name": "exclusion_criteria",
+          "description": "Column 'exclusion_criteria' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "exclusion_criteria"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/exclusion_criteria_detail",
+          "name": "exclusion_criteria_detail",
+          "description": "Column 'exclusion_criteria_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "exclusion_criteria_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/short_summary",
+          "name": "short_summary",
+          "description": "Column 'short_summary' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "short_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/contribution",
+          "name": "contribution",
+          "description": "Column 'contribution' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "contribution"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_short",
+          "name": "phenomenon_short",
+          "description": "Column 'phenomenon_short' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_short"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/target_phenomenon",
+          "name": "target_phenomenon",
+          "description": "Column 'target_phenomenon' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "target_phenomenon"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_defined",
+          "name": "phenomenon_defined",
+          "description": "Column 'phenomenon_defined' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_defined"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_definition",
+          "name": "phenomenon_definition",
+          "description": "Column 'phenomenon_definition' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_definition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/definition_scope",
+          "name": "definition_scope",
+          "description": "Column 'definition_scope' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "definition_scope"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/purpose_extra",
+          "name": "purpose_extra",
+          "description": "Column 'purpose_extra' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "purpose_extra"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_definition",
+          "name": "task_definition",
+          "description": "Column 'task_definition' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_definition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_item_definition",
+          "name": "task_item_definition",
+          "description": "Column 'task_item_definition' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_item_definition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_definition_detail",
+          "name": "task_definition_detail",
+          "description": "Column 'task_definition_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_definition_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_source",
+          "name": "task_source",
+          "description": "Column 'task_source' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_dataset_size",
+          "name": "task_dataset_size",
+          "description": "Column 'task_dataset_size' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_dataset_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_dataset_metadata",
+          "name": "task_dataset_metadata",
+          "description": "Column 'task_dataset_metadata' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_dataset_metadata"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/dataset_metadata_detail",
+          "name": "dataset_metadata_detail",
+          "description": "Column 'dataset_metadata_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dataset_metadata_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/dataset_sampling_method",
+          "name": "dataset_sampling_method",
+          "description": "Column 'dataset_sampling_method' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dataset_sampling_method"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/response_format",
+          "name": "response_format",
+          "description": "Column 'response_format' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "response_format"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_definition",
+          "name": "metric_definition",
+          "description": "Column 'metric_definition' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_definition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_definition_detail",
+          "name": "metric_definition_detail",
+          "description": "Column 'metric_definition_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_definition_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_source_detail",
+          "name": "task_source_detail",
+          "description": "Column 'task_source_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_source_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/authorship",
+          "name": "authorship",
+          "description": "Column 'authorship' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "authorship"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/benchmark_availability",
+          "name": "benchmark_availability",
+          "description": "Column 'benchmark_availability' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "benchmark_availability"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/procedural_extra",
+          "name": "procedural_extra",
+          "description": "Column 'procedural_extra' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "procedural_extra"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/notes_extra",
+          "name": "notes_extra",
+          "description": "Column 'notes_extra' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "notes_extra"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_train_val",
+          "name": "task_train_val",
+          "description": "Column 'task_train_val' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_train_val"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_dataset_size_extra",
+          "name": "task_dataset_size_extra",
+          "description": "Column 'task_dataset_size_extra' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_dataset_size_extra"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/response_format_detail",
+          "name": "response_format_detail",
+          "description": "Column 'response_format_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "response_format_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_aggregation",
+          "name": "metric_aggregation",
+          "description": "Column 'metric_aggregation' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_aggregation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_subscores",
+          "name": "metric_subscores",
+          "description": "Column 'metric_subscores' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_subscores"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_subscores_detail",
+          "name": "metric_subscores_detail",
+          "description": "Column 'metric_subscores_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_subscores_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_metascoring",
+          "name": "metric_metascoring",
+          "description": "Column 'metric_metascoring' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_metascoring"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/benchmark_location",
+          "name": "benchmark_location",
+          "description": "Column 'benchmark_location' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "benchmark_location"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/benchmark",
+          "name": "benchmark",
+          "description": "Column 'benchmark' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "benchmark"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_contested",
+          "name": "phenomenon_contested",
+          "description": "Column 'phenomenon_contested' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_contested"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_face_validity",
+          "name": "task_face_validity",
+          "description": "Column 'task_face_validity' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_face_validity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_face_validity",
+          "name": "metric_face_validity",
+          "description": "Column 'metric_face_validity' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_face_validity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/result_interpretation",
+          "name": "result_interpretation",
+          "description": "Column 'result_interpretation' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "result_interpretation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_comparison",
+          "name": "results_comparison",
+          "description": "Column 'results_comparison' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_comparison"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_comparison_explanation",
+          "name": "results_comparison_explanation",
+          "description": "Column 'results_comparison_explanation' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_comparison_explanation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_realism",
+          "name": "results_realism",
+          "description": "Column 'results_realism' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_realism"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_human_baseline",
+          "name": "results_human_baseline",
+          "description": "Column 'results_human_baseline' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_human_baseline"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_author_validity",
+          "name": "results_author_validity",
+          "description": "Column 'results_author_validity' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_author_validity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_author_validity_detail",
+          "name": "results_author_validity_detail",
+          "description": "Column 'results_author_validity_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_author_validity_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_statistics",
+          "name": "metric_statistics",
+          "description": "Column 'metric_statistics' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_statistics"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_access",
+          "name": "metric_access",
+          "description": "Column 'metric_access' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_access"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_ecology",
+          "name": "task_ecology",
+          "description": "Column 'task_ecology' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_ecology"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_ecology_detail",
+          "name": "task_ecology_detail",
+          "description": "Column 'task_ecology_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_ecology_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/definition_integrity",
+          "name": "definition_integrity",
+          "description": "Column 'definition_integrity' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "definition_integrity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/definition_integrity_detail",
+          "name": "definition_integrity_detail",
+          "description": "Column 'definition_integrity_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "definition_integrity_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_dataset_size_detail",
+          "name": "task_dataset_size_detail",
+          "description": "Column 'task_dataset_size_detail' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_dataset_size_detail"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_fewshot",
+          "name": "metric_fewshot",
+          "description": "Column 'metric_fewshot' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_fewshot"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_taxonomy_root",
+          "name": "phenomenon_taxonomy_root",
+          "description": "Column 'phenomenon_taxonomy_root' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_taxonomy_root"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_taxonomy_leaf",
+          "name": "phenomenon_taxonomy_leaf",
+          "description": "Column 'phenomenon_taxonomy_leaf' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_taxonomy_leaf"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_taxonomy_alternate",
+          "name": "phenomenon_taxonomy_alternate",
+          "description": "Column 'phenomenon_taxonomy_alternate' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_taxonomy_alternate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/new_taxonomy_root",
+          "name": "new_taxonomy_root",
+          "description": "Column 'new_taxonomy_root' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "new_taxonomy_root"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/new_taxonomy_leaf",
+          "name": "new_taxonomy_leaf",
+          "description": "Column 'new_taxonomy_leaf' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "new_taxonomy_leaf"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_source_clean",
+          "name": "task_source_clean",
+          "description": "Column 'task_source_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_source_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/dataset_sampling_method_clean",
+          "name": "dataset_sampling_method_clean",
+          "description": "Column 'dataset_sampling_method_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dataset_sampling_method_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/response_format_clean",
+          "name": "response_format_clean",
+          "description": "Column 'response_format_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "response_format_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_definition_clean",
+          "name": "metric_definition_clean",
+          "description": "Column 'metric_definition_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_definition_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/phenomenon_contested_clean",
+          "name": "phenomenon_contested_clean",
+          "description": "Column 'phenomenon_contested_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "phenomenon_contested_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_face_validity_clean",
+          "name": "task_face_validity_clean",
+          "description": "Column 'task_face_validity_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_face_validity_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_face_validity_clean",
+          "name": "metric_face_validity_clean",
+          "description": "Column 'metric_face_validity_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_face_validity_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_realism_clean",
+          "name": "results_realism_clean",
+          "description": "Column 'results_realism_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_realism_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/results_author_validity_clean",
+          "name": "results_author_validity_clean",
+          "description": "Column 'results_author_validity_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "results_author_validity_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/task_ecology_clean",
+          "name": "task_ecology_clean",
+          "description": "Column 'task_ecology_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_ecology_clean"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "LLM_benchmark_codebook/metric_statistics_clean",
+          "name": "metric_statistics_clean",
+          "description": "Column 'metric_statistics_clean' from LLM_benchmark_codebook.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metric_statistics_clean"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

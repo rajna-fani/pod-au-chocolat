@@ -1,0 +1,23 @@
+{
+  "description": "SWE-rebench is a large-scale dataset of over 21,000 issue\u2013pull request pairs from more than 3,400 Python repositories on GitHub. Each instance includes the issue text, the solution patch, environment setup details, and test results, all validated automatically for correctness. The data is organized into two splits\u2014test and filtered\u2014stored as Parquet files with 21 fields per record. It is intended for training and evaluating LLM-based software engineering agents.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "software engineering",
+    "LLM",
+    "GitHub",
+    "pull requests",
+    "dataset",
+    "automation"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "It is constructed using a fully automated pipeline that continuously extracts real-world interactive SWE tasks from GitHub repositories at scale, as detailed in our paper [SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents](https://arxiv.org/abs/2505.20411).",
+      "value": "The dataset was gathered automatically by a pipeline that pulls real\u2011world issue\u2013pull request pairs from GitHub repositories, ensuring continuous and scalable collection."
+    },
+    "data_use_cases": {
+      "quote": "SWE-rebench is a large-scale dataset designed to support training and evaluation of LLM-based software engineering (SWE) agents, building upon and expanding our earlier release, [SWE-bench-extra](https://huggingface.co/datasets/nebius/SWE-bench-extra).",
+      "value": "The primary purpose of the data is to train and evaluate language\u2011model agents for software engineering tasks, such as bug fixing and code improvement."
+    }
+  },
+  "rai_dropped": {}
+}

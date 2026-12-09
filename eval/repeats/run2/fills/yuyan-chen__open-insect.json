@@ -1,0 +1,24 @@
+{
+  "description": "Open\u2011Insect provides metadata for insect images, including URLs, dimensions, and geographic coordinates. The data is organized into in\u2011distribution, out\u2011of\u2011distribution, and auxiliary splits for three regions: Northeastern North America, Western Europe, and Central America. It also contains a realistic out\u2011of\u2011distribution test set from Barro Colorado Island, Panama, with 197 images of 133 species, 59 of which are likely undescribed. The dataset is intended for benchmarking open\u2011set recognition of novel insect species.",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": [
+    "insects",
+    "biodiversity",
+    "open-set",
+    "image metadata",
+    "GBIF",
+    "species recognition"
+  ],
+  "rai": {
+    "data_use_cases": {
+      "quote": "Open-Insect is curated to benchmark open-set recognition of novel species in biodiversity monitoring",
+      "value": "The primary use is to evaluate open\u2011set recognition models for detecting novel insect species in biodiversity monitoring scenarios."
+    }
+  },
+  "rai_dropped": {
+    "data_collection": {
+      "quote": "URLs pointing to image files compiled from the Global Biodiversity Information Facility (GBIF) as well as other metadata such as latitude, longitude, GBIF speciesKey, and label used to train the classifier.",
+      "value": "The dataset compiles image URLs and associated metadata from GBIF, including geographic coordinates and species identifiers, and incorporates in\u2011distribution data from the AMI dataset."
+    }
+  }
+}

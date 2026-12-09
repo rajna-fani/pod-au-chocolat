@@ -1,0 +1,14 @@
+{
+  "description": "PolyGuard is a large multi\u2011domain dataset designed to support safety policy\u2011grounded guardrails for language models. It contains paired safe and unsafe text examples across domains such as social media, education, HR, finance, law, regulation, code, and cyber. Each domain is split into safe and unsafe subsets and organized into configuration files for easy loading. The data is formatted as JSONL with fields for category, original instance, rephrased instance, and rule.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "safety",
+    "policy",
+    "guardrails",
+    "text classification",
+    "social media",
+    "education"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

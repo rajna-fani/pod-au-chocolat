@@ -1,0 +1,19 @@
+{
+  "description": "The Labyrinth 5x5 Dataset contains the shortest trajectories for 100 unique Labyrinth-v0 maze structures, split into train, validation, test, and random sets. Each trajectory records observations, actions, rewards, episode start flags, and environment configuration strings. The data is organized as separate files for each split, with 100 episodes per split. It is intended for imitation learning and offline reinforcement learning research.",
+  "license": "MIT",
+  "keywords": [
+    "imitation learning",
+    "offline RL",
+    "gymnasium",
+    "maze",
+    "labyrinth",
+    "trajectory"
+  ],
+  "rai": {
+    "data_use_cases": {
+      "quote": "Feel free to download all files from this dataset and use it as you please.",
+      "value": "The dataset is provided for researchers to use in imitation learning, offline inverse reinforcement learning, and related reinforcement learning tasks."
+    }
+  },
+  "rai_dropped": {}
+}

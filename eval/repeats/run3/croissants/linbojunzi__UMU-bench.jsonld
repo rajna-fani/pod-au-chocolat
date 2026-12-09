@@ -1,0 +1,716 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/linbojunzi/UMU-bench",
+  "name": "UMU-bench",
+  "description": "UMU-bench is a multimodal dataset that pairs images with textual fields such as biographies, multimodal QA, unimodal QA, classification labels, cloze prompts, and generation prompts. It is organized into several configurations\u2014Full_Set, Real_Person_Set, forget_5, forget_10, forget_15, retain_85, retain_90, and retain_95\u2014each providing a single train split stored as parquet files. Each record contains an ID, an image, and the relevant textual fields for that configuration.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "citeAs": "Unknown. UMU-bench [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "multimodal",
+    "image-text",
+    "QA",
+    "classification",
+    "cloze",
+    "generation"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://huggingface.co/datasets/linbojunzi/UMU-bench",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "7582897",
+      "contentUrl": "https://huggingface.co/datasets/linbojunzi/UMU-bench/resolve/main/forget_15/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "634adb08d3c8bec0f479ab94d17965354f26f45b75185e752fcabd5a16cd034a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "2562974",
+      "contentUrl": "https://huggingface.co/datasets/linbojunzi/UMU-bench/resolve/main/forget_5/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "e57603f3e0fef83d423b347a90f4a5df4bed4118ef907b26463cb40ae2f39c4e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "1484944",
+      "contentUrl": "https://huggingface.co/datasets/linbojunzi/UMU-bench/resolve/main/real_person/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "d444a2790610524229551984ebc744895ee8f02d64b5c071e1a0b6159ef3ce1c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "5247823",
+      "contentUrl": "https://huggingface.co/datasets/linbojunzi/UMU-bench/resolve/main/forget_10/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "f705c1c63a991f92277625cc9307c2a21eae0e6405cf20eb2d105c7a2483d14c"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "forget_10",
+      "name": "forget_10",
+      "description": "Records from train-00000-of-00001.parquet (50 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/ID",
+          "name": "ID",
+          "description": "Column 'ID'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "ID"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/image",
+          "name": "image",
+          "description": "Column 'image'",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "image"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "forget_10/image/bytes",
+              "name": "bytes",
+              "description": "Column 'bytes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_3"
+                },
+                "extract": {
+                  "column": "image/bytes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "forget_10/image/path",
+              "name": "path",
+              "description": "Column 'path'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_3"
+                },
+                "extract": {
+                  "column": "image/path"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/Biography",
+          "name": "Biography",
+          "description": "Column 'Biography'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Biography"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/MM_QA",
+          "name": "MM_QA",
+          "description": "Column 'MM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "MM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/UM_QA",
+          "name": "UM_QA",
+          "description": "Column 'UM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "UM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/Classify",
+          "name": "Classify",
+          "description": "Column 'Classify'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Classify"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/Cloze",
+          "name": "Cloze",
+          "description": "Column 'Cloze'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Cloze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_10/Generation",
+          "name": "Generation",
+          "description": "Column 'Generation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Generation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "forget_15",
+      "name": "forget_15",
+      "description": "Records from train-00000-of-00001.parquet (75 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/ID",
+          "name": "ID",
+          "description": "Column 'ID'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "ID"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/image",
+          "name": "image",
+          "description": "Column 'image'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "image"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "forget_15/image/bytes",
+              "name": "bytes",
+              "description": "Column 'bytes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "image/bytes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "forget_15/image/path",
+              "name": "path",
+              "description": "Column 'path'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "image/path"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/Biography",
+          "name": "Biography",
+          "description": "Column 'Biography'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Biography"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/MM_QA",
+          "name": "MM_QA",
+          "description": "Column 'MM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "MM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/UM_QA",
+          "name": "UM_QA",
+          "description": "Column 'UM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "UM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/Classify",
+          "name": "Classify",
+          "description": "Column 'Classify'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Classify"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/Cloze",
+          "name": "Cloze",
+          "description": "Column 'Cloze'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Cloze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_15/Generation",
+          "name": "Generation",
+          "description": "Column 'Generation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Generation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "forget_5",
+      "name": "forget_5",
+      "description": "Records from train-00000-of-00001.parquet (25 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/ID",
+          "name": "ID",
+          "description": "Column 'ID'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "ID"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/image",
+          "name": "image",
+          "description": "Column 'image'",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "image"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "forget_5/image/bytes",
+              "name": "bytes",
+              "description": "Column 'bytes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_1"
+                },
+                "extract": {
+                  "column": "image/bytes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "forget_5/image/path",
+              "name": "path",
+              "description": "Column 'path'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_1"
+                },
+                "extract": {
+                  "column": "image/path"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/Biography",
+          "name": "Biography",
+          "description": "Column 'Biography'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Biography"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/MM_QA",
+          "name": "MM_QA",
+          "description": "Column 'MM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "MM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/UM_QA",
+          "name": "UM_QA",
+          "description": "Column 'UM_QA'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "UM_QA"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/Classify",
+          "name": "Classify",
+          "description": "Column 'Classify'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Classify"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/Cloze",
+          "name": "Cloze",
+          "description": "Column 'Cloze'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Cloze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "forget_5/Generation",
+          "name": "Generation",
+          "description": "Column 'Generation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Generation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "real_person",
+      "name": "real_person",
+      "description": "Records from train-00000-of-00001.parquet (153 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/ID",
+          "name": "ID",
+          "description": "Column 'ID'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "ID"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/image",
+          "name": "image",
+          "description": "Column 'image'",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "image"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "real_person/image/bytes",
+              "name": "bytes",
+              "description": "Column 'bytes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_2"
+                },
+                "extract": {
+                  "column": "image/bytes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "real_person/image/path",
+              "name": "path",
+              "description": "Column 'path'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_2"
+                },
+                "extract": {
+                  "column": "image/path"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/Biography",
+          "name": "Biography",
+          "description": "Column 'Biography'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "Biography"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/Classify",
+          "name": "Classify",
+          "description": "Column 'Classify'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "Classify"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/Cloze",
+          "name": "Cloze",
+          "description": "Column 'Cloze'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "Cloze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "real_person/Generation",
+          "name": "Generation",
+          "description": "Column 'Generation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "Generation"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

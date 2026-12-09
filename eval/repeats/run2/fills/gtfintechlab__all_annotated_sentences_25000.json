@@ -1,0 +1,24 @@
+{
+  "description": "The dataset contains 25,000 sentences extracted from the meeting minutes of 25 central banks. Each sentence is annotated with stance, temporal, and uncertainty labels. The data is split into train, validation, and test sets with 17,500, 3,750, and 3,750 examples respectively. The dataset is organized in parquet files with fields sentences, stance_label, time_label, certain_label, year, bank_name, and an index.",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": [
+    "central bank",
+    "monetary policy",
+    "stance detection",
+    "temporal classification",
+    "uncertainty estimation",
+    "finance"
+  ],
+  "rai": {
+    "data_use_cases": {
+      "quote": "This dataset is annotated across three different tasks: Stance Detection, Temporal Classification, and Uncertainty Estimation.",
+      "value": "The annotations support research and applications in stance detection, temporal classification, and uncertainty estimation within monetary policy communications."
+    }
+  },
+  "rai_dropped": {
+    "data_collection": {
+      "quote": "This dataset contains 25,000 sentences taken from the meeting minutes of the 25 central banks referenced in our paper.",
+      "value": "The sentences were collected from the official meeting minutes of 25 central banks, as described in the accompanying paper."
+    }
+  }
+}

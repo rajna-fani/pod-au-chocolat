@@ -1,0 +1,2467 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000",
+  "name": "all_annotated_sentences_25000",
+  "description": "The dataset contains 25,000 sentences extracted from the meeting minutes of 25 central banks. Each sentence is annotated with stance, temporal, and uncertainty labels. The data is split into train, validation, and test sets with 17,500, 3,750, and 3,750 examples respectively. The dataset is organized in parquet files with fields sentences, stance_label, time_label, certain_label, year, bank_name, and an index.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. all_annotated_sentences_25000 [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "central bank",
+    "monetary policy",
+    "stance detection",
+    "temporal classification",
+    "uncertainty estimation",
+    "finance"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "rai:dataUseCases": "The annotations support research and applications in stance detection, temporal classification, and uncertainty estimation within monetary policy communications.",
+  "url": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "croissant.json",
+      "contentSize": "13378",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/croissant.json",
+      "encodingFormat": "application/json",
+      "sha256": "7333d4b217a3a4cc834d3673b60dc034bc4b6b9c91eeffdeadfba71595d032a7"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "val-00000-of-00001.parquet",
+      "contentSize": "403735",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/5768/val-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "a0040d76fedb454ec5e0a6e2a5c00ef4ddd5b623584e9a830167f58772af557a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "1876059",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/5768/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "3087b4c87872942a1699b241865138484dc13da3b0a540638b3654d6d6256b7f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "test-00000-of-00001.parquet",
+      "contentSize": "400060",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/5768/test-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "5974572ec5e523a5f4ae849b89f50e33cc517b46369829c854c5f54ed525b1c1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "val-00000-of-00001.parquet",
+      "contentSize": "401784",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/78516/val-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "0f6628d01c13f4b826a1b7fe9daf84f06f1eee9daf369c7368ed7fe4dbccc3e6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "1876442",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/78516/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "d28e91156383fff831aaad5f6dbe393697e426ea2a3e3ff8c68273077ca5a0a1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "test-00000-of-00001.parquet",
+      "contentSize": "405597",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/78516/test-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "7cec7fbc06735ecc9cff8e5968853be7613bf3172c1625975e3d71e49d6086f1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "val-00000-of-00001.parquet",
+      "contentSize": "405114",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/944601/val-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "cdb7f743841cba8e86905cfe8296c9c5d8248c78ceeefb4174c40806af778161"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_8",
+      "name": "test-00000-of-00001.parquet",
+      "contentSize": "401886",
+      "contentUrl": "https://huggingface.co/datasets/gtfintechlab/all_annotated_sentences_25000/resolve/main/944601/test-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "c9049b0ff115bc2457f1d392ece2606c5440405fbb3d10628468ec0fca9ecb69"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "croissant",
+      "name": "croissant",
+      "description": "Records from croissant.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/_context",
+          "name": "@context",
+          "description": "Column '@context'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "@context"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/_language",
+              "name": "@language",
+              "description": "Field '@language'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/@language"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/_vocab",
+              "name": "@vocab",
+              "description": "Field '@vocab'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/@vocab"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/arrayShape",
+              "name": "arrayShape",
+              "description": "Field 'arrayShape'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/arrayShape"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/citeAs",
+              "name": "citeAs",
+              "description": "Field 'citeAs'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/citeAs"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/column",
+              "name": "column",
+              "description": "Field 'column'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/column"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/conformsTo",
+              "name": "conformsTo",
+              "description": "Field 'conformsTo'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/conformsTo"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/cr",
+              "name": "cr",
+              "description": "Field 'cr'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/cr"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/data",
+              "name": "data",
+              "description": "Field 'data'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/data"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/_context/data/_id",
+                  "name": "@id",
+                  "description": "Field '@id'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "@context/data/@id"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/_context/data/_type",
+                  "name": "@type",
+                  "description": "Field '@type'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "@context/data/@type"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/dataBiases",
+              "name": "dataBiases",
+              "description": "Field 'dataBiases'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/dataBiases"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/dataCollection",
+              "name": "dataCollection",
+              "description": "Field 'dataCollection'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/dataCollection"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/dataType",
+              "name": "dataType",
+              "description": "Field 'dataType'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/dataType"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/_context/dataType/_id",
+                  "name": "@id",
+                  "description": "Field '@id'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "@context/dataType/@id"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/_context/dataType/_type",
+                  "name": "@type",
+                  "description": "Field '@type'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "@context/dataType/@type"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/dct",
+              "name": "dct",
+              "description": "Field 'dct'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/dct"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/extract",
+              "name": "extract",
+              "description": "Field 'extract'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/extract"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/field",
+              "name": "field",
+              "description": "Field 'field'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/field"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/fileObject",
+              "name": "fileObject",
+              "description": "Field 'fileObject'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/fileObject"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/fileProperty",
+              "name": "fileProperty",
+              "description": "Field 'fileProperty'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/fileProperty"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/fileSet",
+              "name": "fileSet",
+              "description": "Field 'fileSet'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/fileSet"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/format",
+              "name": "format",
+              "description": "Field 'format'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/format"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/includes",
+              "name": "includes",
+              "description": "Field 'includes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/includes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/isArray",
+              "name": "isArray",
+              "description": "Field 'isArray'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/isArray"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/isLiveDataset",
+              "name": "isLiveDataset",
+              "description": "Field 'isLiveDataset'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/isLiveDataset"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/jsonPath",
+              "name": "jsonPath",
+              "description": "Field 'jsonPath'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/jsonPath"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/key",
+              "name": "key",
+              "description": "Field 'key'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/key"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/md5",
+              "name": "md5",
+              "description": "Field 'md5'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/md5"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/parentField",
+              "name": "parentField",
+              "description": "Field 'parentField'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/parentField"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/path",
+              "name": "path",
+              "description": "Field 'path'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/path"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/personalSensitiveInformation",
+              "name": "personalSensitiveInformation",
+              "description": "Field 'personalSensitiveInformation'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/personalSensitiveInformation"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/recordSet",
+              "name": "recordSet",
+              "description": "Field 'recordSet'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/recordSet"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/references",
+              "name": "references",
+              "description": "Field 'references'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/references"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/regex",
+              "name": "regex",
+              "description": "Field 'regex'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/regex"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/repeated",
+              "name": "repeated",
+              "description": "Field 'repeated'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/repeated"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/replace",
+              "name": "replace",
+              "description": "Field 'replace'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/replace"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/sc",
+              "name": "sc",
+              "description": "Field 'sc'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/sc"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/separator",
+              "name": "separator",
+              "description": "Field 'separator'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/separator"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/source",
+              "name": "source",
+              "description": "Field 'source'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/source"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/subField",
+              "name": "subField",
+              "description": "Field 'subField'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/subField"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/_context/transform",
+              "name": "transform",
+              "description": "Field 'transform'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "@context/transform"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/_type",
+          "name": "@type",
+          "description": "Column '@type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "@type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/alternateName",
+          "name": "alternateName",
+          "description": "Column 'alternateName'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "alternateName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/conformsTo",
+          "name": "conformsTo",
+          "description": "Column 'conformsTo'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "conformsTo"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/creator",
+          "name": "creator",
+          "description": "Column 'creator'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "creator"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/creator/_type",
+              "name": "@type",
+              "description": "Field '@type'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "creator/@type"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/creator/name",
+              "name": "name",
+              "description": "Field 'name'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "creator/name"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/creator/url",
+              "name": "url",
+              "description": "Field 'url'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "creator/url"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/description",
+          "name": "description",
+          "description": "Column 'description'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/distribution",
+          "name": "distribution",
+          "description": "Column 'distribution'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "distribution"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/_id",
+              "name": "@id",
+              "description": "Field '@id'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/@id"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/_type",
+              "name": "@type",
+              "description": "Field '@type'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/@type"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/containedIn",
+              "name": "containedIn",
+              "description": "Field 'containedIn'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/containedIn"
+                }
+              },
+              "subField": {
+                "@type": "cr:Field",
+                "@id": "croissant/distribution/containedIn/_id",
+                "name": "@id",
+                "description": "Field '@id'",
+                "dataType": "sc:Text",
+                "source": {
+                  "fileObject": {
+                    "@id": "file_0"
+                  },
+                  "extract": {
+                    "column": "distribution/containedIn/@id"
+                  }
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/contentUrl",
+              "name": "contentUrl",
+              "description": "Field 'contentUrl'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/contentUrl"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/description",
+              "name": "description",
+              "description": "Field 'description'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/description"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/encodingFormat",
+              "name": "encodingFormat",
+              "description": "Field 'encodingFormat'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/encodingFormat"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/includes",
+              "name": "includes",
+              "description": "Field 'includes'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/includes"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/name",
+              "name": "name",
+              "description": "Field 'name'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/name"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/distribution/sha256",
+              "name": "sha256",
+              "description": "Field 'sha256'",
+              "dataType": "sc:URL",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "distribution/sha256"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/keywords",
+          "name": "keywords",
+          "description": "Column 'keywords'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "keywords"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/license",
+          "name": "license",
+          "description": "Column 'license'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "license"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/name",
+          "name": "name",
+          "description": "Column 'name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/recordSet",
+          "name": "recordSet",
+          "description": "Column 'recordSet'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "recordSet"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/_id",
+              "name": "@id",
+              "description": "Field '@id'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/@id"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/_type",
+              "name": "@type",
+              "description": "Field '@type'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/@type"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/data",
+              "name": "data",
+              "description": "Field 'data'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/data"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/data/5768_splits_split_name",
+                  "name": "5768_splits/split_name",
+                  "description": "Field '5768_splits/split_name'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/data/5768_splits/split_name"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/data/78516_splits_split_name",
+                  "name": "78516_splits/split_name",
+                  "description": "Field '78516_splits/split_name'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/data/78516_splits/split_name"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/data/944601_splits_split_name",
+                  "name": "944601_splits/split_name",
+                  "description": "Field '944601_splits/split_name'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/data/944601_splits/split_name"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/dataType",
+              "name": "dataType",
+              "description": "Field 'dataType'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/dataType"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/description",
+              "name": "description",
+              "description": "Field 'description'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/description"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/field",
+              "name": "field",
+              "description": "Field 'field'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/field"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/field/_id",
+                  "name": "@id",
+                  "description": "Field '@id'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/@id"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/field/_type",
+                  "name": "@type",
+                  "description": "Field '@type'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/@type"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/field/dataType",
+                  "name": "dataType",
+                  "description": "Field 'dataType'",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/dataType"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/field/references",
+                  "name": "references",
+                  "description": "Field 'references'",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/references"
+                    }
+                  },
+                  "subField": {
+                    "@type": "cr:Field",
+                    "@id": "croissant/recordSet/field/references/field",
+                    "name": "field",
+                    "description": "Field 'field'",
+                    "source": {
+                      "fileObject": {
+                        "@id": "file_0"
+                      },
+                      "extract": {
+                        "column": "recordSet/field/references/field"
+                      }
+                    },
+                    "subField": {
+                      "@type": "cr:Field",
+                      "@id": "croissant/recordSet/field/references/field/_id",
+                      "name": "@id",
+                      "description": "Field '@id'",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_0"
+                        },
+                        "extract": {
+                          "column": "recordSet/field/references/field/@id"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "croissant/recordSet/field/source",
+                  "name": "source",
+                  "description": "Field 'source'",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "recordSet/field/source"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@type": "cr:Field",
+                      "@id": "croissant/recordSet/field/source/extract",
+                      "name": "extract",
+                      "description": "Field 'extract'",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_0"
+                        },
+                        "extract": {
+                          "column": "recordSet/field/source/extract"
+                        }
+                      },
+                      "subField": [
+                        {
+                          "@type": "cr:Field",
+                          "@id": "croissant/recordSet/field/source/extract/column",
+                          "name": "column",
+                          "description": "Field 'column'",
+                          "dataType": "sc:Text",
+                          "source": {
+                            "fileObject": {
+                              "@id": "file_0"
+                            },
+                            "extract": {
+                              "column": "recordSet/field/source/extract/column"
+                            }
+                          }
+                        },
+                        {
+                          "@type": "cr:Field",
+                          "@id": "croissant/recordSet/field/source/extract/fileProperty",
+                          "name": "fileProperty",
+                          "description": "Field 'fileProperty'",
+                          "dataType": "sc:Text",
+                          "source": {
+                            "fileObject": {
+                              "@id": "file_0"
+                            },
+                            "extract": {
+                              "column": "recordSet/field/source/extract/fileProperty"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "@type": "cr:Field",
+                      "@id": "croissant/recordSet/field/source/fileSet",
+                      "name": "fileSet",
+                      "description": "Field 'fileSet'",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_0"
+                        },
+                        "extract": {
+                          "column": "recordSet/field/source/fileSet"
+                        }
+                      },
+                      "subField": {
+                        "@type": "cr:Field",
+                        "@id": "croissant/recordSet/field/source/fileSet/_id",
+                        "name": "@id",
+                        "description": "Field '@id'",
+                        "dataType": "sc:Text",
+                        "source": {
+                          "fileObject": {
+                            "@id": "file_0"
+                          },
+                          "extract": {
+                            "column": "recordSet/field/source/fileSet/@id"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "@type": "cr:Field",
+                      "@id": "croissant/recordSet/field/source/transform",
+                      "name": "transform",
+                      "description": "Field 'transform'",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_0"
+                        },
+                        "extract": {
+                          "column": "recordSet/field/source/transform"
+                        }
+                      },
+                      "subField": {
+                        "@type": "cr:Field",
+                        "@id": "croissant/recordSet/field/source/transform/regex",
+                        "name": "regex",
+                        "description": "Field 'regex'",
+                        "dataType": "sc:Text",
+                        "source": {
+                          "fileObject": {
+                            "@id": "file_0"
+                          },
+                          "extract": {
+                            "column": "recordSet/field/source/transform/regex"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/key",
+              "name": "key",
+              "description": "Field 'key'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/key"
+                }
+              },
+              "subField": {
+                "@type": "cr:Field",
+                "@id": "croissant/recordSet/key/_id",
+                "name": "@id",
+                "description": "Field '@id'",
+                "dataType": "sc:Text",
+                "source": {
+                  "fileObject": {
+                    "@id": "file_0"
+                  },
+                  "extract": {
+                    "column": "recordSet/key/@id"
+                  }
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "croissant/recordSet/name",
+              "name": "name",
+              "description": "Field 'name'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "recordSet/name"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "croissant/url",
+          "name": "url",
+          "description": "Column 'url'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "url"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "5768__test-00000-of-00001",
+      "name": "test-00000-of-00001",
+      "description": "Records from test-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__test-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "5768__train-00000-of-00001",
+      "name": "train-00000-of-00001",
+      "description": "Records from train-00000-of-00001.parquet (17500 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__train-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "5768__val-00000-of-00001",
+      "name": "val-00000-of-00001",
+      "description": "Records from val-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "5768__val-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "78516__test-00000-of-00001",
+      "name": "test-00000-of-00001",
+      "description": "Records from test-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__test-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "78516__train-00000-of-00001",
+      "name": "train-00000-of-00001",
+      "description": "Records from train-00000-of-00001.parquet (17500 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__train-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "78516__val-00000-of-00001",
+      "name": "val-00000-of-00001",
+      "description": "Records from val-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "78516__val-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "944601__test-00000-of-00001",
+      "name": "test-00000-of-00001",
+      "description": "Records from test-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__test-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "944601__val-00000-of-00001",
+      "name": "val-00000-of-00001",
+      "description": "Records from val-00000-of-00001.parquet (3750 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/sentences",
+          "name": "sentences",
+          "description": "Column 'sentences'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "sentences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/stance_label",
+          "name": "stance_label",
+          "description": "Column 'stance_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "stance_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/time_label",
+          "name": "time_label",
+          "description": "Column 'time_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "time_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/certain_label",
+          "name": "certain_label",
+          "description": "Column 'certain_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "certain_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/year",
+          "name": "year",
+          "description": "Column 'year'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/bank_name",
+          "name": "bank_name",
+          "description": "Column 'bank_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "bank_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "944601__val-00000-of-00001/__index_level_0__",
+          "name": "__index_level_0__",
+          "description": "Column '__index_level_0__'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "__index_level_0__"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

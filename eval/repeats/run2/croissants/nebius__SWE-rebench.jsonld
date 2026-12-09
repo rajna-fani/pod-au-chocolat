@@ -1,0 +1,746 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/nebius/SWE-rebench",
+  "name": "SWE-rebench",
+  "description": "SWE-rebench is a large-scale dataset of over 21,000 issue\u2013pull request pairs from more than 3,400 Python repositories. Each task is validated through automated environment setup and test execution, ensuring correctness of the gold patch. The dataset is intended to train and evaluate large language model agents for software engineering tasks.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. SWE-rebench [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "software engineering",
+    "LLM",
+    "GitHub",
+    "dataset",
+    "automation",
+    "evaluation"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "rai:dataCollection": "The dataset is collected by a fully automated pipeline that continuously extracts real\u2011world interactive software engineering tasks from GitHub repositories.",
+  "rai:dataUseCases": "The dataset is designed to support training and evaluation of large language model agents for software engineering tasks.",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "filtered-00000-of-00001.parquet",
+      "contentSize": "33886640",
+      "contentUrl": "https://huggingface.co/datasets/nebius/SWE-rebench/resolve/main/data/filtered-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "b2f037217a849732bf2e9b9d2b59d11561d03b4191a55c3142e1e58248817cfa"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "data",
+      "name": "data",
+      "description": "Records from filtered-00000-of-00001.parquet (6542 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "data/instance_id",
+          "name": "instance_id",
+          "description": "Column 'instance_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "instance_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/base_commit",
+          "name": "base_commit",
+          "description": "Column 'base_commit'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "base_commit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/created_at",
+          "name": "created_at",
+          "description": "Column 'created_at'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "created_at"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/environment_setup_commit",
+          "name": "environment_setup_commit",
+          "description": "Column 'environment_setup_commit'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "environment_setup_commit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/hints_text",
+          "name": "hints_text",
+          "description": "Column 'hints_text'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "hints_text"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/patch",
+          "name": "patch",
+          "description": "Column 'patch'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "patch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/problem_statement",
+          "name": "problem_statement",
+          "description": "Column 'problem_statement'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "problem_statement"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/repo",
+          "name": "repo",
+          "description": "Column 'repo'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "repo"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/test_patch",
+          "name": "test_patch",
+          "description": "Column 'test_patch'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "test_patch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/meta",
+          "name": "meta",
+          "description": "Column 'meta'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "meta"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/commit_name",
+              "name": "commit_name",
+              "description": "Column 'commit_name'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/commit_name"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/failed_lite_validators",
+              "name": "failed_lite_validators",
+              "description": "Column 'failed_lite_validators'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/failed_lite_validators"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/has_test_patch",
+              "name": "has_test_patch",
+              "description": "Column 'has_test_patch'",
+              "dataType": "sc:Boolean",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/has_test_patch"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/is_lite",
+              "name": "is_lite",
+              "description": "Column 'is_lite'",
+              "dataType": "sc:Boolean",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/is_lite"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/llm_score",
+              "name": "llm_score",
+              "description": "Column 'llm_score'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/llm_score"
+                }
+              },
+              "subField": [
+                {
+                  "@type": "cr:Field",
+                  "@id": "data/meta/llm_score/difficulty_score",
+                  "name": "difficulty_score",
+                  "description": "Column 'difficulty_score'",
+                  "dataType": "cr:Int64",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "meta/llm_score/difficulty_score"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "data/meta/llm_score/issue_text_score",
+                  "name": "issue_text_score",
+                  "description": "Column 'issue_text_score'",
+                  "dataType": "cr:Int64",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "meta/llm_score/issue_text_score"
+                    }
+                  }
+                },
+                {
+                  "@type": "cr:Field",
+                  "@id": "data/meta/llm_score/test_score",
+                  "name": "test_score",
+                  "description": "Column 'test_score'",
+                  "dataType": "cr:Int64",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_0"
+                    },
+                    "extract": {
+                      "column": "meta/llm_score/test_score"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/meta/num_modified_files",
+              "name": "num_modified_files",
+              "description": "Column 'num_modified_files'",
+              "dataType": "cr:Int64",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "meta/num_modified_files"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/version",
+          "name": "version",
+          "description": "Column 'version'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/install_config",
+          "name": "install_config",
+          "description": "Column 'install_config'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "install_config"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/env_vars",
+              "name": "env_vars",
+              "description": "Column 'env_vars'",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/env_vars"
+                }
+              },
+              "subField": {
+                "@type": "cr:Field",
+                "@id": "data/install_config/env_vars/JUPYTER_PLATFORM_DIRS",
+                "name": "JUPYTER_PLATFORM_DIRS",
+                "description": "Column 'JUPYTER_PLATFORM_DIRS'",
+                "dataType": "sc:Text",
+                "source": {
+                  "fileObject": {
+                    "@id": "file_0"
+                  },
+                  "extract": {
+                    "column": "install_config/env_vars/JUPYTER_PLATFORM_DIRS"
+                  }
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/env_yml_path",
+              "name": "env_yml_path",
+              "description": "Column 'env_yml_path'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/env_yml_path"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/install",
+              "name": "install",
+              "description": "Column 'install'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/install"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/log_parser",
+              "name": "log_parser",
+              "description": "Column 'log_parser'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/log_parser"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/no_use_env",
+              "name": "no_use_env",
+              "description": "Column 'no_use_env'",
+              "dataType": "sc:Boolean",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/no_use_env"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/packages",
+              "name": "packages",
+              "description": "Column 'packages'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/packages"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/pip_packages",
+              "name": "pip_packages",
+              "description": "Column 'pip_packages'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/pip_packages"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/pre_install",
+              "name": "pre_install",
+              "description": "Column 'pre_install'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/pre_install"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/python",
+              "name": "python",
+              "description": "Column 'python'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/python"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/reqs_path",
+              "name": "reqs_path",
+              "description": "Column 'reqs_path'",
+              "cr:arrayShape": "-1",
+              "cr:isArray": true,
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/reqs_path"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "data/install_config/test_cmd",
+              "name": "test_cmd",
+              "description": "Column 'test_cmd'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "install_config/test_cmd"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/requirements",
+          "name": "requirements",
+          "description": "Column 'requirements'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "requirements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/environment",
+          "name": "environment",
+          "description": "Column 'environment'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "environment"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/FAIL_TO_PASS",
+          "name": "FAIL_TO_PASS",
+          "description": "Column 'FAIL_TO_PASS'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "FAIL_TO_PASS"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/FAIL_TO_FAIL",
+          "name": "FAIL_TO_FAIL",
+          "description": "Column 'FAIL_TO_FAIL'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "FAIL_TO_FAIL"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/PASS_TO_PASS",
+          "name": "PASS_TO_PASS",
+          "description": "Column 'PASS_TO_PASS'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "PASS_TO_PASS"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/PASS_TO_FAIL",
+          "name": "PASS_TO_FAIL",
+          "description": "Column 'PASS_TO_FAIL'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "PASS_TO_FAIL"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/license_name",
+          "name": "license_name",
+          "description": "Column 'license_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "license_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/docker_image",
+          "name": "docker_image",
+          "description": "Column 'docker_image'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "docker_image"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/image_name",
+          "name": "image_name",
+          "description": "Column 'image_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "image_name"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

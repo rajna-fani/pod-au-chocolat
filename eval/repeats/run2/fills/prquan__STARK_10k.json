@@ -1,0 +1,23 @@
+{
+  "description": "STARK is a benchmark for spatial\u2011temporal reasoning in cyber\u2011physical systems, containing 25 tasks and over 10,000 question\u2011answer pairs. The data is organized in CSV files with a query and answer column, simulating sensor observations and field variables. It supports open\u2011ended answers and evaluates both direct reasoning and Python code generation.",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "spatial\u2011temporal reasoning",
+    "cyber\u2011physical systems",
+    "benchmark",
+    "LLM evaluation",
+    "sensor simulation",
+    "question\u2011answering"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "Simulates real-world data from range sensors, bearing sensors, region (proximity) sensors, and event-based (e.g., TOA) sensors, as well as real and synthetic field variable datasets (e.g., air quality, traffic, temperature).",
+      "value": "The dataset was created by simulating observations from various sensor modalities and incorporating real and synthetic field variable data such as air quality, traffic, and temperature."
+    },
+    "data_use_cases": {
+      "quote": "Benchmarking LLM and LRM performance in geometric localization, trajectory tracking, spatial/temporal relationship inference, and real-world navigation tasks.",
+      "value": "The benchmark is intended for evaluating large language models and reasoning models on spatial\u2011temporal tasks, including localization, tracking, relationship inference, and navigation, as well as assessing multi\u2011step reasoning pipelines and code generation."
+    }
+  },
+  "rai_dropped": {}
+}

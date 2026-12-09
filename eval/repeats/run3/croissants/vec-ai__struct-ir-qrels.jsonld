@@ -1,0 +1,570 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels",
+  "name": "struct-ir-qrels",
+  "description": "This dataset contains relevance judgments for a variety of domains such as academic, finance, human resources, LLM agent and tool, product search, and resume search. Each configuration provides a test split in JSON Lines format with three fields: corpus_id, query_id, and label. The label indicates relevance (e.g., 0 or 1). The dataset is organized into separate configs for each domain, each pointing to its own qrels file.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "citeAs": "Unknown. struct-ir-qrels [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "relevance judgments",
+    "qrels",
+    "search evaluation",
+    "domain-specific",
+    "JSON Lines",
+    "test data"
+  ],
+  "license": "apache-2.0",
+  "url": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "e-commerce_recom.qrels.test.jsonl",
+      "contentSize": "72318",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/llm_agent_and_tool/e-commerce_recom.qrels.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "87f26b9fb49e21e95dfb04239b6a668be5abe618b02dfecf50157513aab4b2f6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "virtual_assistan.qrels.test.jsonl",
+      "contentSize": "75077",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/llm_agent_and_tool/virtual_assistan.qrels.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "287c2ebbd6745a5fe55bcbe06ff506f6cecfa36e191ae00e31f7739bfe9a6809"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "e-commerce_recom.qrels-v1.test.jsonl",
+      "contentSize": "72318",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/llm_agent_and_tool/e-commerce_recom.qrels-v1.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "87f26b9fb49e21e95dfb04239b6a668be5abe618b02dfecf50157513aab4b2f6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "virtual_assistan.qrels-v1.test.jsonl",
+      "contentSize": "75077",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/llm_agent_and_tool/virtual_assistan.qrels-v1.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "287c2ebbd6745a5fe55bcbe06ff506f6cecfa36e191ae00e31f7739bfe9a6809"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "automotive_searc.qrels-v1.test.jsonl",
+      "contentSize": "72439",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/product_search/automotive_searc.qrels-v1.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "6b5e6fa4931824e9ed2c8e20ae88905d6aa561191f3f5c49ae0bad1ba36e711a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "automotive_searc.qrels.test.jsonl",
+      "contentSize": "72439",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/product_search/automotive_searc.qrels.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "6b5e6fa4931824e9ed2c8e20ae88905d6aa561191f3f5c49ae0bad1ba36e711a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "toys_and_games_s.qrels.test.jsonl",
+      "contentSize": "73167",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/product_search/toys_and_games_s.qrels.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "72e686ed866dc2fe21b48e23b094867012ebd4ff1e73ff96a8a356c9ccf1314d"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "toys_and_games_s.qrels-v1.test.jsonl",
+      "contentSize": "73167",
+      "contentUrl": "https://huggingface.co/datasets/vec-ai/struct-ir-qrels/resolve/main/product_search/toys_and_games_s.qrels-v1.test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "72e686ed866dc2fe21b48e23b094867012ebd4ff1e73ff96a8a356c9ccf1314d"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "e-commerce_recom.qrels.test.jsonl",
+      "name": "e-commerce_recom.qrels.test.jsonl",
+      "description": "Records from e-commerce_recom.qrels.test.jsonl (525 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "virtual_assistan.qrels.test.jsonl",
+      "name": "virtual_assistan.qrels.test.jsonl",
+      "description": "Records from virtual_assistan.qrels.test.jsonl (545 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "e-commerce_recom.qrels-v1.test.jsonl",
+      "name": "e-commerce_recom.qrels-v1.test.jsonl",
+      "description": "Records from e-commerce_recom.qrels-v1.test.jsonl (525 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels-v1.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels-v1.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "e-commerce_recom.qrels-v1.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "virtual_assistan.qrels-v1.test.jsonl",
+      "name": "virtual_assistan.qrels-v1.test.jsonl",
+      "description": "Records from virtual_assistan.qrels-v1.test.jsonl (545 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels-v1.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels-v1.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "virtual_assistan.qrels-v1.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "automotive_searc.qrels-v1.test.jsonl",
+      "name": "automotive_searc.qrels-v1.test.jsonl",
+      "description": "Records from automotive_searc.qrels-v1.test.jsonl (559 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels-v1.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels-v1.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels-v1.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "automotive_searc.qrels.test.jsonl",
+      "name": "automotive_searc.qrels.test.jsonl",
+      "description": "Records from automotive_searc.qrels.test.jsonl (559 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "automotive_searc.qrels.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "toys_and_games_s.qrels.test.jsonl",
+      "name": "toys_and_games_s.qrels.test.jsonl",
+      "description": "Records from toys_and_games_s.qrels.test.jsonl (564 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "toys_and_games_s.qrels-v1.test.jsonl",
+      "name": "toys_and_games_s.qrels-v1.test.jsonl",
+      "description": "Records from toys_and_games_s.qrels-v1.test.jsonl (564 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels-v1.test.jsonl/corpus_id",
+          "name": "corpus_id",
+          "description": "Column 'corpus_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "corpus_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels-v1.test.jsonl/label",
+          "name": "label",
+          "description": "Column 'label'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "toys_and_games_s.qrels-v1.test.jsonl/query_id",
+          "name": "query_id",
+          "description": "Column 'query_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "query_id"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

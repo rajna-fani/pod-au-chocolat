@@ -1,0 +1,28 @@
+{
+  "description": "CineTechBench is a benchmark dataset of cinematographic technique annotations. It contains over 600 manually annotated movie images and 120 movie clips, each labeled for seven cinematographic dimensions such as shot scale, angle, composition, camera movement, lighting, color, and focal length. The dataset provides metadata files linking to publicly available video and image sources, but does not host the media itself. The annotations are organized in JSON files for video and image data, along with movie metadata.",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "cinematography",
+    "annotation",
+    "benchmark",
+    "video",
+    "image",
+    "metadata"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "founded on precise, manual annotation by seasoned cinematography experts",
+      "value": "The data was collected through manual annotation by experienced cinematography experts, who labeled over 600 movie images and 120 movie clips for seven cinematographic dimensions. The dataset only includes metadata and publicly available links to the original media, respecting copyright and using fair\u2011use provisions."
+    },
+    "data_use_cases": {
+      "quote": "benchmark for cinematographic technique understanding and generation",
+      "value": "CineTechBench is intended as a benchmark for research on cinematographic technique understanding and generation, enabling evaluation of models in academic settings."
+    }
+  },
+  "rai_dropped": {
+    "data_limitations": {
+      "quote": "The Dataset does not host or distribute any copyrighted video or image files.",
+      "value": "The dataset contains only metadata and hyperlinks; it does not host the actual video or image files, and it cannot be used for commercial purposes or modified due to the CC\u2011BY\u2011NC\u2011ND license."
+    }
+  }
+}

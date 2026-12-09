@@ -1,0 +1,14 @@
+{
+  "description": "This dataset contains a Croissant metadata file that describes a graph machine learning dataset for materials and molecules. The JSON file includes 11 fields such as name, description, keywords, and a record set that references the dataset's content. It is organized according to the Croissant schema and is intended to provide a standardized description of the dataset.",
+  "license": "apache-2.0",
+  "keywords": [
+    "graph-ml",
+    "materials",
+    "molecules",
+    "mlip",
+    "croissant",
+    "metadata"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

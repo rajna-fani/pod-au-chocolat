@@ -1,0 +1,622 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/xuan-liu/FGBench",
+  "name": "FGBench",
+  "description": "FGBench is a collection of question\u2011answer pairs that probe how functional groups affect molecular properties. Each record contains SMILES strings for a target and reference molecule, the functional group differences, and the ground\u2011truth property values. The dataset is split into training and test sets and is intended for benchmarking large language models on molecular property reasoning.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. FGBench [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "chemistry",
+    "molecular",
+    "functional groups",
+    "question-answering",
+    "property prediction",
+    "SMILES"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "rai:dataCollection": "The data was derived from the MoleculeNet datasets, with functional group information extracted and processed.",
+  "url": "https://huggingface.co/datasets/xuan-liu/FGBench",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "train.jsonl",
+      "contentSize": "802839869",
+      "contentUrl": "https://huggingface.co/datasets/xuan-liu/FGBench/resolve/main/train.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "f49bc7d268d5e35beb6bde641d94a10dcef3154b5c38a32c18d36d87fc3056f1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "test.jsonl",
+      "contentSize": "10516742",
+      "contentUrl": "https://huggingface.co/datasets/xuan-liu/FGBench/resolve/main/test.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "7d3eb9550158fe1e52a5f0d5616b532f52b31f72d59748b3950a64cd145421f0"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "train.jsonl",
+      "name": "train.jsonl",
+      "description": "Records from train.jsonl (2700 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/answer",
+          "name": "answer",
+          "description": "Column 'answer'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/connect_dict",
+          "name": "connect_dict",
+          "description": "Column 'connect_dict'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "connect_dict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/disconnect_list",
+          "name": "disconnect_list",
+          "description": "Column 'disconnect_list'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "disconnect_list"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/property_name",
+          "name": "property_name",
+          "description": "Column 'property_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "property_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/question",
+          "name": "question",
+          "description": "Column 'question'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/ref_diff",
+          "name": "ref_diff",
+          "description": "Column 'ref_diff'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "ref_diff"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/ref_label",
+          "name": "ref_label",
+          "description": "Column 'ref_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "ref_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/ref_mapped_smiles",
+          "name": "ref_mapped_smiles",
+          "description": "Column 'ref_mapped_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "ref_mapped_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/ref_smiles",
+          "name": "ref_smiles",
+          "description": "Column 'ref_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "ref_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/split",
+          "name": "split",
+          "description": "Column 'split'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/target_diff",
+          "name": "target_diff",
+          "description": "Column 'target_diff'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "target_diff"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/target_label",
+          "name": "target_label",
+          "description": "Column 'target_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "target_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/target_mapped_smiles",
+          "name": "target_mapped_smiles",
+          "description": "Column 'target_mapped_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "target_mapped_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/target_smiles",
+          "name": "target_smiles",
+          "description": "Column 'target_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "target_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/task_num",
+          "name": "task_num",
+          "description": "Column 'task_num'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "task_num"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train.jsonl/type",
+          "name": "type",
+          "description": "Column 'type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "type"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "test.jsonl",
+      "name": "test.jsonl",
+      "description": "Records from test.jsonl (3132 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/answer",
+          "name": "answer",
+          "description": "Column 'answer'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "answer"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/connect_dict",
+          "name": "connect_dict",
+          "description": "Column 'connect_dict'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "connect_dict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/dataset",
+          "name": "dataset",
+          "description": "Column 'dataset'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dataset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/disconnect_list",
+          "name": "disconnect_list",
+          "description": "Column 'disconnect_list'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "disconnect_list"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/property_name",
+          "name": "property_name",
+          "description": "Column 'property_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "property_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/question",
+          "name": "question",
+          "description": "Column 'question'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/ref_diff",
+          "name": "ref_diff",
+          "description": "Column 'ref_diff'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "ref_diff"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/ref_label",
+          "name": "ref_label",
+          "description": "Column 'ref_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "ref_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/ref_mapped_smiles",
+          "name": "ref_mapped_smiles",
+          "description": "Column 'ref_mapped_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "ref_mapped_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/ref_smiles",
+          "name": "ref_smiles",
+          "description": "Column 'ref_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "ref_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/split",
+          "name": "split",
+          "description": "Column 'split'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/target_diff",
+          "name": "target_diff",
+          "description": "Column 'target_diff'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "target_diff"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/target_label",
+          "name": "target_label",
+          "description": "Column 'target_label'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "target_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/target_mapped_smiles",
+          "name": "target_mapped_smiles",
+          "description": "Column 'target_mapped_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "target_mapped_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/target_smiles",
+          "name": "target_smiles",
+          "description": "Column 'target_smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "target_smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/task_num",
+          "name": "task_num",
+          "description": "Column 'task_num'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "task_num"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test.jsonl/type",
+          "name": "type",
+          "description": "Column 'type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "type"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

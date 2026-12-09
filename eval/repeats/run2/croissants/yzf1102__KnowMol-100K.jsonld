@@ -1,0 +1,215 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/yzf1102/KnowMol-100K",
+  "name": "KnowMol-100K",
+  "description": "KnowMol\u2011100K contains 100,000 molecules with detailed, multi\u2011level annotations. Each entry is stored in JSON and includes identifiers, chemical names, SMILES, SELFIES, atom mappings, functional group mappings, structural descriptions, and physicochemical property annotations. The data is organized per molecule, with fields such as cid, IUPACName, smiles, MolecularFormula, atom_map, SELFIES, fg_name2atom, construction, and property. This format supports cheminformatics research and machine\u2011learning applications.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. KnowMol-100K [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "chemistry",
+    "molecules",
+    "cheminformatics",
+    "PubChem",
+    "JSON",
+    "dataset"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "rai:dataCollection": "The dataset was compiled by extracting molecules from PubChem and enriching them with annotations generated through RDKit and GPT\u20114o, producing multi\u2011level descriptions of atoms, functional groups, structures, and properties.",
+  "url": "https://huggingface.co/datasets/yzf1102/KnowMol-100K",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "KnowMol_100k.jsonl",
+      "contentSize": "273081803",
+      "contentUrl": "https://huggingface.co/datasets/yzf1102/KnowMol-100K/resolve/main/KnowMol_100k.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "73c42db04ef7fbb92d426c4c07194c41fbd484e43a9c44bb794c108dc708f1e1"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "KnowMol_100k.jsonl",
+      "name": "KnowMol_100k.jsonl",
+      "description": "Records from KnowMol_100k.jsonl (1409 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/IUPACName",
+          "name": "IUPACName",
+          "description": "Column 'IUPACName'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "IUPACName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/MolecularFormula",
+          "name": "MolecularFormula",
+          "description": "Column 'MolecularFormula'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "MolecularFormula"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/SELFIES",
+          "name": "SELFIES",
+          "description": "Column 'SELFIES'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "SELFIES"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/cid",
+          "name": "cid",
+          "description": "Column 'cid'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "cid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/functional_group",
+          "name": "functional_group",
+          "description": "Column 'functional_group'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "functional_group"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/property",
+          "name": "property",
+          "description": "Column 'property'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "property"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/smiles",
+          "name": "smiles",
+          "description": "Column 'smiles'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "smiles"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "KnowMol_100k.jsonl/structure",
+          "name": "structure",
+          "description": "Column 'structure'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "structure"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "SWE-rebench is a large-scale dataset of over 21,000 issue\u2013pull request pairs from more than 3,400 Python repositories. Each task is validated through automated environment setup and test execution, ensuring correctness of the gold patch. The dataset is intended to train and evaluate large language model agents for software engineering tasks.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "software engineering",
+    "LLM",
+    "GitHub",
+    "dataset",
+    "automation",
+    "evaluation"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "fully automated pipeline that continuously extracts real-world interactive SWE tasks from GitHub repositories at scale",
+      "value": "The dataset is collected by a fully automated pipeline that continuously extracts real\u2011world interactive software engineering tasks from GitHub repositories."
+    },
+    "data_use_cases": {
+      "quote": "SWE-rebench is a large-scale dataset designed to support training and evaluation of LLM-based software engineering (SWE) agents",
+      "value": "The dataset is designed to support training and evaluation of large language model agents for software engineering tasks."
+    }
+  },
+  "rai_dropped": {}
+}

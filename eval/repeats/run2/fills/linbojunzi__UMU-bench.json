@@ -1,0 +1,14 @@
+{
+  "description": "The UMU-bench dataset contains image and text data for a variety of tasks. Each record includes an ID, an image, a biography, and several text fields such as MM_QA, UM_QA, Classify, Cloze, and Generation. The dataset is organized into multiple configurations (Full_Set, Real_Person_Set, forget_5, forget_10, forget_15, retain_85, retain_90, retain_95) each with a single train split. The configurations differ in the presence of certain fields and in the proportion of data retained or forgotten.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "image-text",
+    "biography",
+    "question-answering",
+    "classification",
+    "cloze",
+    "generation"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

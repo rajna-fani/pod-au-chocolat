@@ -1,0 +1,14 @@
+{
+  "datasets": 21,
+  "gated": 1,
+  "unsupported_format": 2,
+  "completed": 18,
+  "valid": 18,
+  "producer_with_any_rai": 0,
+  "ours_with_any_rai": 10,
+  "rai_fields_kept": 16,
+  "rai_fields_dropped": 8,
+  "license_checked": 16,
+  "license_match": 16,
+  "median_total_s": 128.6
+}

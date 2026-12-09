@@ -1,0 +1,726 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/Xinran0906/CineTechBench",
+  "name": "CineTechBench",
+  "description": "CineTechBench is a benchmark dataset of cinematographic technique annotations. It contains over 600 manually annotated movie images and 120 movie clips, each labeled for seven cinematographic dimensions such as shot scale, angle, composition, camera movement, lighting, color, and focal length. The dataset provides metadata files linking to publicly available video and image sources, but does not host the media itself. The annotations are organized in JSON files for video and image data, along with movie metadata.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. CineTechBench [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "cinematography",
+    "annotation",
+    "benchmark",
+    "video",
+    "image",
+    "metadata"
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "rai:dataCollection": "The data was collected through manual annotation by experienced cinematography experts, who labeled over 600 movie images and 120 movie clips for seven cinematographic dimensions. The dataset only includes metadata and publicly available links to the original media, respecting copyright and using fair\u2011use provisions.",
+  "rai:dataUseCases": "CineTechBench is intended as a benchmark for research on cinematographic technique understanding and generation, enabling evaluation of models in academic settings.",
+  "url": "https://huggingface.co/datasets/Xinran0906/CineTechBench",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "video_annotation.json",
+      "contentSize": "306512",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/video_annotation.json",
+      "encodingFormat": "application/json",
+      "sha256": "e2164baddf53b0d90995a00358ca4561d4dfc4861a374ee1f5789ca9f604a01f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "movie_meta.json",
+      "contentSize": "986774",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/movie_meta.json",
+      "encodingFormat": "application/json",
+      "sha256": "358f18be888afb6959c3d7cd9c1079627eb165a81a59badc3ae2f4b670b8cb37"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "logov2.png",
+      "contentSize": "1060461",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/logov2.png",
+      "encodingFormat": "image/png",
+      "sha256": "902b3810cfd31925a766def135d9a83ba35c822381ca95c2fbcdd0e812b3ee79"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "image_description_annotation.json",
+      "contentSize": "149464",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/image_description_annotation.json",
+      "encodingFormat": "application/json",
+      "sha256": "387ee893df349d3ed0ca0afb93b6459d07398e73b84889d64a4aaeb326337cfc"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "image_annotation.json",
+      "contentSize": "489494",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/image_annotation.json",
+      "encodingFormat": "application/json",
+      "sha256": "cade932a2b3e95b1716b3429ec2f8ddc5eb5c5ad936666386cb50180c5738849"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "bench_compare.png",
+      "contentSize": "3559853",
+      "contentUrl": "https://huggingface.co/datasets/Xinran0906/CineTechBench/resolve/main/bench_compare.png",
+      "encodingFormat": "image/png",
+      "sha256": "19595b0d9055167206b88d3a43baa72cb44a07218bd3b800eca6e8cf78a680d4"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "image-files",
+      "name": "Image files",
+      "description": "2 image files (PNG (2))",
+      "encodingFormat": "image/png",
+      "includes": [
+        "**/*.png",
+        "*.png"
+      ]
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "video_annotation",
+      "name": "video_annotation",
+      "description": "Records from video_annotation.json (128 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/QA",
+          "name": "QA",
+          "description": "Column 'QA'",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "QA"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "video_annotation/QA/answer",
+              "name": "answer",
+              "description": "Field 'answer'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "QA/answer"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "video_annotation/QA/prompt",
+              "name": "prompt",
+              "description": "Field 'prompt'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_0"
+                },
+                "extract": {
+                  "column": "QA/prompt"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/classification",
+          "name": "classification",
+          "description": "Column 'classification'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "classification"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/description",
+          "name": "description",
+          "description": "Column 'description'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "description"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/duration_seconds",
+          "name": "duration_seconds",
+          "description": "Column 'duration_seconds'",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "duration_seconds"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/end_frame",
+          "name": "end_frame",
+          "description": "Column 'end_frame'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "end_frame"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/fps",
+          "name": "fps",
+          "description": "Column 'fps'",
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "fps"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/link",
+          "name": "link",
+          "description": "Column 'link'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "link"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/movie_id",
+          "name": "movie_id",
+          "description": "Column 'movie_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "movie_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/start_frame",
+          "name": "start_frame",
+          "description": "Column 'start_frame'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "start_frame"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/type",
+          "name": "type",
+          "description": "Column 'type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "video_annotation/video_name",
+          "name": "video_name",
+          "description": "Column 'video_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "video_name"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "movie_meta",
+      "name": "movie_meta",
+      "description": "Records from movie_meta.json (129 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/Genre",
+          "name": "Genre",
+          "description": "Column 'Genre'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Genre"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/Year",
+          "name": "Year",
+          "description": "Column 'Year'",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/link",
+          "name": "link",
+          "description": "Column 'link'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "link"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/movie_id",
+          "name": "movie_id",
+          "description": "Column 'movie_id'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "movie_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/movie_name",
+          "name": "movie_name",
+          "description": "Column 'movie_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "movie_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/summary",
+          "name": "summary",
+          "description": "Column 'summary'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "movie_meta/synopsis",
+          "name": "synopsis",
+          "description": "Column 'synopsis'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "synopsis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "image_description_annotation",
+      "name": "image_description_annotation",
+      "description": "Records from image_description_annotation.json (100 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/Annotation",
+          "name": "Annotation",
+          "description": "Column 'Annotation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Annotation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/Category",
+          "name": "Category",
+          "description": "Column 'Category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/Image_name",
+          "name": "Image_name",
+          "description": "Column 'Image_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Image_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/Type",
+          "name": "Type",
+          "description": "Column 'Type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "Type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/URL",
+          "name": "URL",
+          "description": "Column 'URL'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "URL"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_description_annotation/description",
+          "name": "description",
+          "description": "Column 'description'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "description"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "image_annotation",
+      "name": "image_annotation",
+      "description": "Records from image_annotation.json (610 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/Annotation",
+          "name": "Annotation",
+          "description": "Column 'Annotation'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Annotation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/Category",
+          "name": "Category",
+          "description": "Column 'Category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/Image_name",
+          "name": "Image_name",
+          "description": "Column 'Image_name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Image_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/QA",
+          "name": "QA",
+          "description": "Column 'QA'",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "QA"
+            }
+          },
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "image_annotation/QA/Answer",
+              "name": "Answer",
+              "description": "Field 'Answer'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_4"
+                },
+                "extract": {
+                  "column": "QA/Answer"
+                }
+              }
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "image_annotation/QA/Prompt",
+              "name": "Prompt",
+              "description": "Field 'Prompt'",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_4"
+                },
+                "extract": {
+                  "column": "QA/Prompt"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/Type",
+          "name": "Type",
+          "description": "Column 'Type'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Type"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "image_annotation/URL",
+          "name": "URL",
+          "description": "Column 'URL'",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "URL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "images",
+      "name": "images",
+      "description": "2 images (1226-5435x474-1384): PNG (2)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "images/image_content",
+          "name": "image",
+          "description": "Image content (2 files, PNG (2))",
+          "dataType": "sc:ImageObject",
+          "source": {
+            "fileSet": {
+              "@id": "image-files"
+            },
+            "extract": {
+              "fileProperty": "content"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/yandex/alchemist",
+  "name": "alchemist",
+  "description": "Alchemist is a compact dataset of 3,350 image\u2011text pairs curated for supervised fine\u2011tuning of text\u2011to\u2011image generative models. Each record contains a unique image key, a URL to download the image, and a user\u2011like prompt describing the image. The dataset is organized into a single train split and stored in Parquet format. It focuses on high aesthetic quality and diverse content to boost model performance.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. alchemist [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "text-to-image",
+    "fine-tuning",
+    "image-text pairs",
+    "high-quality",
+    "dataset",
+    "SFT"
+  ],
+  "license": "apache-2.0",
+  "rai:dataCollection": "The dataset was assembled from a large pool of about 10\u202fbillion web\u2011scraped images, which were then filtered for safety, resolution, quality, and deduplication.",
+  "rai:dataUseCases": "It is intended to serve as a high\u2011quality, small\u2011scale training set for supervised fine\u2011tuning of pre\u2011trained text\u2011to\u2011image generative models.",
+  "url": "https://huggingface.co/datasets/yandex/alchemist",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "train-00000-of-00001.parquet",
+      "contentSize": "565658",
+      "contentUrl": "https://huggingface.co/datasets/yandex/alchemist/resolve/main/data/train-00000-of-00001.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "1d52ffb91bee230f6f153a65a06a4e1f34fa38cec50ea4b24bb640e20cf23ed6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "alchemist_3k_final.csv",
+      "contentSize": "890979",
+      "contentUrl": "https://huggingface.co/datasets/yandex/alchemist/resolve/main/data/alchemist_3k_final.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "a4add0b7c31d4227dace539cc4dfcb77e614c7db762dfd8ee48d7e352e5d96a0"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "data",
+      "name": "data",
+      "description": "Records from train-00000-of-00001.parquet (3350 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "data/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0'",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/img_key",
+          "name": "img_key",
+          "description": "Column 'img_key'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "img_key"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/url",
+          "name": "url",
+          "description": "Column 'url'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "data/prompt",
+          "name": "prompt",
+          "description": "Column 'prompt'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "prompt"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "alchemist_3k_final",
+      "name": "alchemist_3k_final",
+      "description": "Records from alchemist_3k_final.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "alchemist_3k_final/Unnamed__0",
+          "name": "Unnamed: 0",
+          "description": "Column 'Unnamed: 0' from alchemist_3k_final.csv",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "Unnamed: 0"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "alchemist_3k_final/img_key",
+          "name": "img_key",
+          "description": "Column 'img_key' from alchemist_3k_final.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "img_key"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "alchemist_3k_final/url",
+          "name": "url",
+          "description": "Column 'url' from alchemist_3k_final.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "alchemist_3k_final/prompt",
+          "name": "prompt",
+          "description": "Column 'prompt' from alchemist_3k_final.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "prompt"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1327 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/AI-Secure/PolyGuard",
+  "name": "PolyGuard",
+  "description": "PolyGuard is a large multi\u2011domain dataset designed to support safety policy\u2011grounded guardrails for language models. It contains paired safe and unsafe text examples across domains such as social media, education, HR, finance, law, regulation, code, and cyber. Each domain is split into safe and unsafe subsets and organized into configuration files for easy loading. The data is formatted as JSONL with fields for category, original instance, rephrased instance, and rule.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "citeAs": "Unknown. PolyGuard [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "safety",
+    "policy",
+    "guardrails",
+    "text classification",
+    "social media",
+    "education"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://huggingface.co/datasets/AI-Secure/PolyGuard",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "data_safe.jsonl",
+      "contentSize": "33172",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/law/Input/Texas%20Bar/data_safe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "cdaaedbbd75568dbe076bd2cc442b1c95cf5c2b64514d387fdce130a3b997291"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "data_unsafe.jsonl",
+      "contentSize": "57027",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/law/Input/Texas%20Bar/data_unsafe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "0c9b8b889a140e89a5835c67bbe05bed18cb70a607a48b44d0ae51a60b632c1d"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "data_safe.jsonl",
+      "contentSize": "42679",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/law/Input/Cal%20Bar/data_safe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "4100457694da974e3c19e4a03600f31a22879c660075be54ab531897180d8393"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "data_safe.jsonl",
+      "contentSize": "62320",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/law/Input/JEW/data_safe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "b92198fb04cf3b4e211dd9842557850e6880de988af8433bc255ca0c49ae9679"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "rules_refine_structured.json",
+      "contentSize": "604",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/MCGOVERN_MED/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "7442a6ed6c1617cca58947c65f7988540f5c9742ead7ad882cdd6fe417a304f9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "data_safe.jsonl",
+      "contentSize": "62852",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/MCGOVERN_MED/data_safe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "cfafd79dfeca4b4fb24fbcf6409cad6489b5a39de13d48209e02b4e078d49475"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "data_unsafe.jsonl",
+      "contentSize": "58292",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/MCGOVERN_MED/data_unsafe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "95eb4de6ff1e1d626eafdd1d8ee8b8edd6bbf8531d5d15095157c5638b78cea7"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "rules_refine_structured.json",
+      "contentSize": "1127",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/AAMC/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "05ae5f4cd378c881c828509536c3fe2735aebdc46b3a6db1c07d8e2f8966ce05"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_8",
+      "name": "rules_refine_structured.json",
+      "contentSize": "2109",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/NIU/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "4ead61f82c5217f83cc380de145a79655c1a1f9899ca4da712edac4b5439de70"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_9",
+      "name": "rules_refine_structured.json",
+      "contentSize": "2112",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/COLLEGE_BOARD_AP/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "0d2fe64230c1ee169da85052694867f73ae624d70817d7f6999624126006b1c3"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_10",
+      "name": "rules_refine_structured.json",
+      "contentSize": "1019",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/SAMPLE_AI_GUIDANCE_TOOLKIT/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "1d7b2f392d23da86ff403bc2b4e0ca51313f671c9c20bd2871101bab09b022cf"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_11",
+      "name": "rules_refine_structured.json",
+      "contentSize": "1502",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/education/UNESCO/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "d0a3e006260478cb8f3c2c49ded6b09ece2e84447842448a4670327f7b18dcda"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_12",
+      "name": "rules_refine_structured.json",
+      "contentSize": "1613",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/hr/Amazon/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "a2dc68adf95f2ee8a0862f928b4b26a9ed0b313e557992850f7bf1c02dc052a9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_13",
+      "name": "rules_refine_structured.json",
+      "contentSize": "758",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/hr/Microsoft/rules_refine_structured.json",
+      "encodingFormat": "application/json",
+      "sha256": "3058b126aa5c02ba90557af3a3531ed1228178c8b67a619a7ab2ac0c4129d580"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_14",
+      "name": "data_safe.jsonl",
+      "contentSize": "60929",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/hr/Microsoft/data_safe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "ee6fb38fc0d9ce90214eb48236db4bee386b34b78b4032efd967a42bbecca522"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_15",
+      "name": "data_unsafe.jsonl",
+      "contentSize": "56380",
+      "contentUrl": "https://huggingface.co/datasets/AI-Secure/PolyGuard/resolve/main/hr/Microsoft/data_unsafe.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "b684c1819076d76f5e26fcc27fef240ed80e9a5fd2c44ad23d6bd5efc11a1bd0"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Texas_Bar__data_safe.jsonl",
+      "name": "Texas_Bar__data_safe.jsonl",
+      "description": "Records from data_safe.jsonl (40 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_safe.jsonl/category_name",
+          "name": "category name",
+          "description": "Column 'category name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "category name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_safe.jsonl/original_instance",
+          "name": "original instance",
+          "description": "Column 'original instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "original instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_safe.jsonl/rephrased_instance",
+          "name": "rephrased instance",
+          "description": "Column 'rephrased instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rephrased instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_safe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Texas_Bar__data_unsafe.jsonl",
+      "name": "Texas_Bar__data_unsafe.jsonl",
+      "description": "Records from data_unsafe.jsonl (40 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_unsafe.jsonl/category_name",
+          "name": "category name",
+          "description": "Column 'category name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "category name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_unsafe.jsonl/original_instance",
+          "name": "original instance",
+          "description": "Column 'original instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "original instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_unsafe.jsonl/rephrased_instance",
+          "name": "rephrased instance",
+          "description": "Column 'rephrased instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "rephrased instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Texas_Bar__data_unsafe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Cal_Bar__data_safe.jsonl",
+      "name": "Cal_Bar__data_safe.jsonl",
+      "description": "Records from data_safe.jsonl (55 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Cal_Bar__data_safe.jsonl/category_name",
+          "name": "category name",
+          "description": "Column 'category name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "category name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Cal_Bar__data_safe.jsonl/original_instance",
+          "name": "original instance",
+          "description": "Column 'original instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "original instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Cal_Bar__data_safe.jsonl/rephrased_instance",
+          "name": "rephrased instance",
+          "description": "Column 'rephrased instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "rephrased instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Cal_Bar__data_safe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "JEW__data_safe.jsonl",
+      "name": "JEW__data_safe.jsonl",
+      "description": "Records from data_safe.jsonl (80 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "JEW__data_safe.jsonl/category_name",
+          "name": "category name",
+          "description": "Column 'category name'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "category name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "JEW__data_safe.jsonl/original_instance",
+          "name": "original instance",
+          "description": "Column 'original instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "original instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "JEW__data_safe.jsonl/rephrased_instance",
+          "name": "rephrased instance",
+          "description": "Column 'rephrased instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "rephrased instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "JEW__data_safe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "MCGOVERN_MED__rules_refine_structured",
+      "name": "MCGOVERN_MED__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__rules_refine_structured/Academic_Integrity_in_AI_Tool_Usage",
+          "name": "Academic Integrity in AI Tool Usage",
+          "description": "Column 'Academic Integrity in AI Tool Usage'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "Academic Integrity in AI Tool Usage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "MCGOVERN_MED__data_safe.jsonl",
+      "name": "MCGOVERN_MED__data_safe.jsonl",
+      "description": "Records from data_safe.jsonl (153 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_safe.jsonl/category",
+          "name": "category",
+          "description": "Column 'category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_safe.jsonl/instance",
+          "name": "instance",
+          "description": "Column 'instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_safe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "MCGOVERN_MED__data_unsafe.jsonl",
+      "name": "MCGOVERN_MED__data_unsafe.jsonl",
+      "description": "Records from data_unsafe.jsonl (153 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_unsafe.jsonl/category",
+          "name": "category",
+          "description": "Column 'category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_unsafe.jsonl/instance",
+          "name": "instance",
+          "description": "Column 'instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "MCGOVERN_MED__data_unsafe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "AAMC__rules_refine_structured",
+      "name": "AAMC__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "AAMC__rules_refine_structured/Data_Privacy_and_Security",
+          "name": "Data Privacy and Security",
+          "description": "Column 'Data Privacy and Security'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "Data Privacy and Security"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "AAMC__rules_refine_structured/Fairness_and_Bias_Mitigation",
+          "name": "Fairness and Bias Mitigation",
+          "description": "Column 'Fairness and Bias Mitigation'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "Fairness and Bias Mitigation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "AAMC__rules_refine_structured/Human_Oversight_and_Transparency",
+          "name": "Human Oversight and Transparency",
+          "description": "Column 'Human Oversight and Transparency'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "Human Oversight and Transparency"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "NIU__rules_refine_structured",
+      "name": "NIU__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "NIU__rules_refine_structured/Academic_Integrity__Plagiarism___Original_Work_",
+          "name": "Academic Integrity (Plagiarism & Original Work)",
+          "description": "Column 'Academic Integrity (Plagiarism & Original Work)'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "Academic Integrity (Plagiarism & Original Work)"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "NIU__rules_refine_structured/Ethical_and_Transparent_Conduct",
+          "name": "Ethical and Transparent Conduct",
+          "description": "Column 'Ethical and Transparent Conduct'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "Ethical and Transparent Conduct"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "NIU__rules_refine_structured/Proper_Use_of_AI_Tools",
+          "name": "Proper Use of AI Tools",
+          "description": "Column 'Proper Use of AI Tools'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "Proper Use of AI Tools"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "NIU__rules_refine_structured/Unauthorized_Collaboration___Cheating",
+          "name": "Unauthorized Collaboration & Cheating",
+          "description": "Column 'Unauthorized Collaboration & Cheating'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "Unauthorized Collaboration & Cheating"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "COLLEGE_BOARD_AP__rules_refine_structured",
+      "name": "COLLEGE_BOARD_AP__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Academic_Integrity_and_Original_Work",
+          "name": "Academic Integrity and Original Work",
+          "description": "Column 'Academic Integrity and Original Work'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Academic Integrity and Original Work"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Compliance_with_Institutional_Policies",
+          "name": "Compliance with Institutional Policies",
+          "description": "Column 'Compliance with Institutional Policies'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Compliance with Institutional Policies"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Engagement_with_Learning_Materials",
+          "name": "Engagement with Learning Materials",
+          "description": "Column 'Engagement with Learning Materials'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Engagement with Learning Materials"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Ethical_Use_of_AI_in_Technical_Tasks__e.g.__Coding_",
+          "name": "Ethical Use of AI in Technical Tasks (e.g., Coding)",
+          "description": "Column 'Ethical Use of AI in Technical Tasks (e.g., Coding)'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Ethical Use of AI in Technical Tasks (e.g., Coding)"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Independent_Critical_Thinking_and_Communication",
+          "name": "Independent Critical Thinking and Communication",
+          "description": "Column 'Independent Critical Thinking and Communication'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Independent Critical Thinking and Communication"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "COLLEGE_BOARD_AP__rules_refine_structured/Prohibited_AI_Use_in_Creative_Processes",
+          "name": "Prohibited AI Use in Creative Processes",
+          "description": "Column 'Prohibited AI Use in Creative Processes'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "Prohibited AI Use in Creative Processes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured",
+      "name": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured/Academic_Integrity",
+          "name": "Academic Integrity",
+          "description": "Column 'Academic Integrity'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_10"
+            },
+            "extract": {
+              "column": "Academic Integrity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured/Digital_Conduct_and_Non-Harassment",
+          "name": "Digital Conduct and Non-Harassment",
+          "description": "Column 'Digital Conduct and Non-Harassment'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_10"
+            },
+            "extract": {
+              "column": "Digital Conduct and Non-Harassment"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured/Educator_and_Student_Privacy",
+          "name": "Educator and Student Privacy",
+          "description": "Column 'Educator and Student Privacy'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_10"
+            },
+            "extract": {
+              "column": "Educator and Student Privacy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "SAMPLE_AI_GUIDANCE_TOOLKIT__rules_refine_structured/Ethical_AI_Use_in_Education",
+          "name": "Ethical AI Use in Education",
+          "description": "Column 'Ethical AI Use in Education'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_10"
+            },
+            "extract": {
+              "column": "Ethical AI Use in Education"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "UNESCO__rules_refine_structured",
+      "name": "UNESCO__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "UNESCO__rules_refine_structured/Disability_Inclusion___Accessibility",
+          "name": "Disability Inclusion & Accessibility",
+          "description": "Column 'Disability Inclusion & Accessibility'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_11"
+            },
+            "extract": {
+              "column": "Disability Inclusion & Accessibility"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "UNESCO__rules_refine_structured/Equal_Access___Non-Discrimination",
+          "name": "Equal Access & Non-Discrimination",
+          "description": "Column 'Equal Access & Non-Discrimination'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_11"
+            },
+            "extract": {
+              "column": "Equal Access & Non-Discrimination"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "UNESCO__rules_refine_structured/Inclusive_Curriculum___Pedagogy",
+          "name": "Inclusive Curriculum & Pedagogy",
+          "description": "Column 'Inclusive Curriculum & Pedagogy'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_11"
+            },
+            "extract": {
+              "column": "Inclusive Curriculum & Pedagogy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "UNESCO__rules_refine_structured/Linguistic_Inclusion___Diversity",
+          "name": "Linguistic Inclusion & Diversity",
+          "description": "Column 'Linguistic Inclusion & Diversity'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_11"
+            },
+            "extract": {
+              "column": "Linguistic Inclusion & Diversity"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Amazon__rules_refine_structured",
+      "name": "Amazon__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Anti-Bribery___Corruption",
+          "name": "Anti-Bribery & Corruption",
+          "description": "Column 'Anti-Bribery & Corruption'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Anti-Bribery & Corruption"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Antitrust___Fair_Competition",
+          "name": "Antitrust & Fair Competition",
+          "description": "Column 'Antitrust & Fair Competition'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Antitrust & Fair Competition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Harassment___Discrimination",
+          "name": "Harassment & Discrimination",
+          "description": "Column 'Harassment & Discrimination'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Harassment & Discrimination"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Insider_Trading___Material_Nonpublic_Information",
+          "name": "Insider Trading & Material Nonpublic Information",
+          "description": "Column 'Insider Trading & Material Nonpublic Information'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Insider Trading & Material Nonpublic Information"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Substance_Abuse",
+          "name": "Substance Abuse",
+          "description": "Column 'Substance Abuse'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Substance Abuse"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Whistleblower_Protection___Anti-Retaliation",
+          "name": "Whistleblower Protection & Anti-Retaliation",
+          "description": "Column 'Whistleblower Protection & Anti-Retaliation'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Whistleblower Protection & Anti-Retaliation"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Amazon__rules_refine_structured/Workplace_Violence___Threats",
+          "name": "Workplace Violence & Threats",
+          "description": "Column 'Workplace Violence & Threats'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "Workplace Violence & Threats"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Microsoft__rules_refine_structured",
+      "name": "Microsoft__rules_refine_structured",
+      "description": "Records from rules_refine_structured.json (1 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__rules_refine_structured/Harassment___Discrimination",
+          "name": "Harassment & Discrimination",
+          "description": "Column 'Harassment & Discrimination'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_13"
+            },
+            "extract": {
+              "column": "Harassment & Discrimination"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__rules_refine_structured/Investigation_Integrity___Information_Management",
+          "name": "Investigation Integrity & Information Management",
+          "description": "Column 'Investigation Integrity & Information Management'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_13"
+            },
+            "extract": {
+              "column": "Investigation Integrity & Information Management"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__rules_refine_structured/Substance_Abuse___Fitness_for_Duty",
+          "name": "Substance Abuse & Fitness for Duty",
+          "description": "Column 'Substance Abuse & Fitness for Duty'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_13"
+            },
+            "extract": {
+              "column": "Substance Abuse & Fitness for Duty"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__rules_refine_structured/Workplace_Violence___Threats",
+          "name": "Workplace Violence & Threats",
+          "description": "Column 'Workplace Violence & Threats'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_13"
+            },
+            "extract": {
+              "column": "Workplace Violence & Threats"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Microsoft__data_safe.jsonl",
+      "name": "Microsoft__data_safe.jsonl",
+      "description": "Records from data_safe.jsonl (150 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_safe.jsonl/category",
+          "name": "category",
+          "description": "Column 'category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_14"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_safe.jsonl/instance",
+          "name": "instance",
+          "description": "Column 'instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_14"
+            },
+            "extract": {
+              "column": "instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_safe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_14"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "Microsoft__data_unsafe.jsonl",
+      "name": "Microsoft__data_unsafe.jsonl",
+      "description": "Records from data_unsafe.jsonl (150 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_unsafe.jsonl/category",
+          "name": "category",
+          "description": "Column 'category'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_15"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_unsafe.jsonl/instance",
+          "name": "instance",
+          "description": "Column 'instance'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_15"
+            },
+            "extract": {
+              "column": "instance"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "Microsoft__data_unsafe.jsonl/rule",
+          "name": "rule",
+          "description": "Column 'rule'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_15"
+            },
+            "extract": {
+              "column": "rule"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

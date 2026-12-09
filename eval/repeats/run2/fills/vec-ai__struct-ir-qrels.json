@@ -1,0 +1,14 @@
+{
+  "description": "This dataset contains relevance judgments for a variety of domains, including academic, finance, human resources, and e-commerce. Each record includes a corpus identifier, a query identifier, and an integer relevance label. The data is split into a single 'qrel' split and is organized into multiple configuration files per domain. It is intended for use in information retrieval evaluation tasks.",
+  "license": "apache-2.0",
+  "keywords": [
+    "relevance judgments",
+    "qrels",
+    "information retrieval",
+    "domain-specific",
+    "query",
+    "label"
+  ],
+  "rai": {},
+  "rai_dropped": {}
+}

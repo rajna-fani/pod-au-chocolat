@@ -45,6 +45,8 @@ A run on the [NeurIPS 2025 Datasets & Benchmarks sample](eval/picks.json) from c
 
 Eight datasets got no RAI fields. For seven, the model proposed none it could support from the card. The eighth (worldmodelbench) has no dataset card, so the model was not called. Leaving a field empty when the card is silent is the intended behaviour.
 
+We ran the same eval two more times ([`eval/repeats/`](eval/repeats/)). Across all 3 runs every file passed the validator (18 / 18 each time), the license matched 16 / 16 each time, and the kept RAI fields stayed between 16 and 18 across 10 to 11 datasets.
+
 Per-dataset rows are in [`eval/results/rows.json`](eval/results/rows.json), every baked file is in [`eval/results/croissants/`](eval/results/croissants/), and every model answer with its quotes is in [`eval/results/fills/`](eval/results/fills/).
 
 ## How it works

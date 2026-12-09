@@ -1,0 +1,23 @@
+{
+  "description": "This dataset contains relevance judgments for a variety of domains such as academic, finance, human resources, LLM agent and tool, product search, and resume search. Each configuration provides a test split in JSON Lines format with three fields: corpus_id, query_id, and label. The label indicates relevance (e.g., 0 or 1). The dataset is organized into separate configs for each domain, each pointing to its own qrels file.",
+  "license": "apache-2.0",
+  "keywords": [
+    "relevance judgments",
+    "qrels",
+    "search evaluation",
+    "domain-specific",
+    "JSON Lines",
+    "test data"
+  ],
+  "rai": {},
+  "rai_dropped": {
+    "data_collection": {
+      "quote": "data_files:",
+      "value": "The card does not describe how or where the data was collected."
+    },
+    "data_use_cases": {
+      "quote": "data_files:",
+      "value": "The card does not specify intended uses."
+    }
+  }
+}

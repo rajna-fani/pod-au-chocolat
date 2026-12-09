@@ -1,0 +1,3391 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "@id": "https://huggingface.co/datasets/colabfit/carbon-24_unique",
+  "name": "carbon-24_unique",
+  "description": "Carbon-24 Unique is a curated set of 4,250 unique carbon crystal structures derived from the carbon-24 dataset. Duplicate structures were removed using StructureMatcher, and enantiomorph pairs were also eliminated. The data is provided in parquet files split into training, validation, and test sets, with additional configurations that group structures by the number of atoms per unit cell. It is intended for generative modeling and materials discovery research.",
+  "conformsTo": [
+    "http://mlcommons.org/croissant/1.1",
+    "http://mlcommons.org/croissant/RAI/1.0"
+  ],
+  "citeAs": "Unknown. carbon-24_unique [Data set].",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Unknown"
+  },
+  "keywords": [
+    "carbon",
+    "crystal structures",
+    "DFT",
+    "generative modeling",
+    "materials discovery",
+    "dataset splits"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "rai:dataCollection": "The dataset was created by extracting unique carbon structures from the carbon-24 collection, removing duplicates with StructureMatcher and eliminating enantiomorph pairs.",
+  "rai:dataUseCases": "It is intended for use in generative modeling, materials discovery, and benchmarking crystal structure prediction tasks.",
+  "url": "https://huggingface.co/datasets/colabfit/carbon-24_unique",
+  "version": "1.0.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_0",
+      "name": "carbon-24_unique_test.parquet",
+      "contentSize": "552585",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/random_split/carbon-24_unique_test.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "c04e9c54a949b367abb4958c0143739403e9ed093b413930bc2949896e56e1f6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_1",
+      "name": "carbon-24_unique_train.parquet",
+      "contentSize": "1628180",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/random_split/carbon-24_unique_train.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "35333f92831125cb6186ff1293be9c3d83767af6c16f419e531905abb816c02b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_2",
+      "name": "carbon-24_unique_val.parquet",
+      "contentSize": "542039",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/random_split/carbon-24_unique_val.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "4492f42b6e0479fb67b301990b2a94a660a417aff88757fc208b6f955c6f3d37"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_3",
+      "name": "train.parquet",
+      "contentSize": "1258636",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/low_to_high/train.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "2117610ef6cdecc7c44839508b6a01d0fa510e6b41ad729b99116359d773466b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_4",
+      "name": "test.parquet",
+      "contentSize": "647202",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/low_to_high/test.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "bd6378418260fdc0ed962b911f94bb508468440b631ce5208f279358950aac2e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_5",
+      "name": "val.parquet",
+      "contentSize": "781293",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/low_to_high/val.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "d7d7625a18a40dcd3ac9a92e66312e755bc739f21dca75e240c50a759fe79865"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_6",
+      "name": "test.parquet",
+      "contentSize": "418118",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/high_to_low/test.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "b430c798d75774b1e1e991988f18de151743f2c09f7fafd819b4eadc44904ae3"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_7",
+      "name": "val.parquet",
+      "contentSize": "439659",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/high_to_low/val.parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "a5acfb7b8492049bf307d2fc9681e32d99bbfa939f841e20ea2b4057477c8db5"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_8",
+      "name": "test_materialsID.csv",
+      "contentSize": "14704",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/random_split/test_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "bfec361dd11405720636b58bd2778e4dac1e473aebc5d626e66907fba78bacd3"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_9",
+      "name": "val_materialsID.csv",
+      "contentSize": "14686",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/random_split/val_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ff2a0c9389cdaa2b3b0bce1f7e83f1ba1e83e74a9949eddb8c020c230dd73587"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_10",
+      "name": "train_materialsID.csv",
+      "contentSize": "44094",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/random_split/train_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ff0538247ab5bd415843cd1a79087e7a9833b671ed8dd58239228e1855bcbf80"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_11",
+      "name": "test_materialsID.csv",
+      "contentSize": "14059",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/low_to_high/test_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "152b6cb83ecdfa135a89aa47436f29e1e9720a586f8a64f2dc5ac091616fc2fa"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_12",
+      "name": "val_materialsID.csv",
+      "contentSize": "19991",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/low_to_high/val_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "52919348f1b1723b4e02315926f225d0141acbe89d5421707f13c1d7876e9afa"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_13",
+      "name": "train_materialsID.csv",
+      "contentSize": "39434",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/low_to_high/train_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "4d10e05b48f5cb3388579d38280e356aed30aa2c8090926f654630ce0f3898da"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_14",
+      "name": "test_materialsID.csv",
+      "contentSize": "14349",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/high_to_low/test_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ea77be1bf20ee3219733c459735e71ca1c968931825b2e95205736e868776445"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "file_15",
+      "name": "val_materialsID.csv",
+      "contentSize": "13614",
+      "contentUrl": "https://huggingface.co/datasets/colabfit/carbon-24_unique/resolve/main/supplemental/high_to_low/val_materialsID.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "b8c84fa9d336410cd071079c2bac9a3bf0bbbaa9e58f4312b7573df331d84fd3"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "high_to_low__test",
+      "name": "test",
+      "description": "Records from test.parquet (825 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_6"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "high_to_low__val",
+      "name": "val",
+      "description": "Records from val.parquet (792 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_7"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "low_to_high__test",
+      "name": "test",
+      "description": "Records from test.parquet (811 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_4"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "train",
+      "name": "train",
+      "description": "Records from train.parquet (2280 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "train/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "train/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_3"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "low_to_high__val",
+      "name": "val",
+      "description": "Records from val.parquet (1159 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_5"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "carbon-24_unique_test",
+      "name": "carbon-24_unique_test",
+      "description": "Records from carbon-24_unique_test.parquet (850 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_test/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_0"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "carbon-24_unique_train",
+      "name": "carbon-24_unique_train",
+      "description": "Records from carbon-24_unique_train.parquet (2550 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_train/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_1"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "carbon-24_unique_val",
+      "name": "carbon-24_unique_val",
+      "description": "Records from carbon-24_unique_val.parquet (850 rows)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/id",
+          "name": "id",
+          "description": "Column 'id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/hash",
+          "name": "hash",
+          "description": "Column 'hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/last_modified",
+          "name": "last_modified",
+          "description": "Column 'last_modified'",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "last_modified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/dataset_ids",
+          "name": "dataset_ids",
+          "description": "Column 'dataset_ids'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "dataset_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/chemical_formula_hill",
+          "name": "chemical_formula_hill",
+          "description": "Column 'chemical_formula_hill'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "chemical_formula_hill"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/chemical_formula_reduced",
+          "name": "chemical_formula_reduced",
+          "description": "Column 'chemical_formula_reduced'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "chemical_formula_reduced"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/chemical_formula_anonymous",
+          "name": "chemical_formula_anonymous",
+          "description": "Column 'chemical_formula_anonymous'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "chemical_formula_anonymous"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/elements",
+          "name": "elements",
+          "description": "Column 'elements'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "elements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/elements_ratios",
+          "name": "elements_ratios",
+          "description": "Column 'elements_ratios'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "elements_ratios"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/atomic_numbers",
+          "name": "atomic_numbers",
+          "description": "Column 'atomic_numbers'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "atomic_numbers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/nsites",
+          "name": "nsites",
+          "description": "Column 'nsites'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "nsites"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/nelements",
+          "name": "nelements",
+          "description": "Column 'nelements'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "nelements"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/nperiodic_dimensions",
+          "name": "nperiodic_dimensions",
+          "description": "Column 'nperiodic_dimensions'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "nperiodic_dimensions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/cell",
+          "name": "cell",
+          "description": "Column 'cell'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/dimension_types",
+          "name": "dimension_types",
+          "description": "Column 'dimension_types'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "dimension_types"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/pbc",
+          "name": "pbc",
+          "description": "Column 'pbc'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "pbc"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/names",
+          "name": "names",
+          "description": "Column 'names'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "names"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/labels",
+          "name": "labels",
+          "description": "Column 'labels'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "labels"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/metadata_id",
+          "name": "metadata_id",
+          "description": "Column 'metadata_id'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "metadata_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/metadata_path",
+          "name": "metadata_path",
+          "description": "Column 'metadata_path'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "metadata_path"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/metadata_size",
+          "name": "metadata_size",
+          "description": "Column 'metadata_size'",
+          "dataType": "cr:Int32",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "metadata_size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/structure_hash",
+          "name": "structure_hash",
+          "description": "Column 'structure_hash'",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "structure_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "carbon-24_unique_val/positions_00",
+          "name": "positions_00",
+          "description": "Column 'positions_00'",
+          "cr:arrayShape": "-1",
+          "cr:isArray": true,
+          "dataType": "cr:Float64",
+          "source": {
+            "fileObject": {
+              "@id": "file_2"
+            },
+            "extract": {
+              "column": "positions_00"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "random_split__test_materialsID",
+      "name": "test_materialsID",
+      "description": "Records from test_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "random_split__test_materialsID/C-34600-2154-46",
+          "name": "C-34600-2154-46",
+          "description": "Column 'C-34600-2154-46' from test_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_8"
+            },
+            "extract": {
+              "column": "C-34600-2154-46"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "random_split__val_materialsID",
+      "name": "val_materialsID",
+      "description": "Records from val_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "random_split__val_materialsID/C-113032-4206-47",
+          "name": "C-113032-4206-47",
+          "description": "Column 'C-113032-4206-47' from val_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_9"
+            },
+            "extract": {
+              "column": "C-113032-4206-47"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "random_split__train_materialsID",
+      "name": "train_materialsID",
+      "description": "Records from train_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "random_split__train_materialsID/C-107752-5318-11",
+          "name": "C-107752-5318-11",
+          "description": "Column 'C-107752-5318-11' from train_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_10"
+            },
+            "extract": {
+              "column": "C-107752-5318-11"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "low_to_high__test_materialsID",
+      "name": "test_materialsID",
+      "description": "Records from test_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__test_materialsID/C-107752-5318-11",
+          "name": "C-107752-5318-11",
+          "description": "Column 'C-107752-5318-11' from test_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_11"
+            },
+            "extract": {
+              "column": "C-107752-5318-11"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "low_to_high__val_materialsID",
+      "name": "val_materialsID",
+      "description": "Records from val_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__val_materialsID/C-47625-6113-21",
+          "name": "C-47625-6113-21",
+          "description": "Column 'C-47625-6113-21' from val_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_12"
+            },
+            "extract": {
+              "column": "C-47625-6113-21"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "low_to_high__train_materialsID",
+      "name": "train_materialsID",
+      "description": "Records from train_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "low_to_high__train_materialsID/C-157691-3994-22",
+          "name": "C-157691-3994-22",
+          "description": "Column 'C-157691-3994-22' from train_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_13"
+            },
+            "extract": {
+              "column": "C-157691-3994-22"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "high_to_low__test_materialsID",
+      "name": "test_materialsID",
+      "description": "Records from test_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__test_materialsID/C-157691-3994-22",
+          "name": "C-157691-3994-22",
+          "description": "Column 'C-157691-3994-22' from test_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_14"
+            },
+            "extract": {
+              "column": "C-157691-3994-22"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "high_to_low__val_materialsID",
+      "name": "val_materialsID",
+      "description": "Records from val_materialsID.csv",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "high_to_low__val_materialsID/C-107738-4561-53",
+          "name": "C-107738-4561-53",
+          "description": "Column 'C-107738-4561-53' from val_materialsID.csv",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_15"
+            },
+            "extract": {
+              "column": "C-107738-4561-53"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

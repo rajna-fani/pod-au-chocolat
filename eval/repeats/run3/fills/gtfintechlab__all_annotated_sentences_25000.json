@@ -1,0 +1,24 @@
+{
+  "description": "The all_annotated_sentences_25000 dataset contains 25,000 sentences extracted from the meeting minutes of 25 central banks. Each sentence is annotated for stance (hawkish, dovish, neutral, irrelevant), temporal orientation (forward\u2011looking, not forward\u2011looking), and uncertainty (certain, uncertain). The data is split into train (17,500 examples), validation (3,750 examples), and test (3,750 examples) sets.",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": [
+    "central bank",
+    "monetary policy",
+    "stance detection",
+    "temporal classification",
+    "uncertainty estimation",
+    "finance"
+  ],
+  "rai": {
+    "data_use_cases": {
+      "quote": "This dataset is annotated across three different tasks: Stance Detection, Temporal Classification, and Uncertainty Estimation.",
+      "value": "The dataset is intended for training and evaluating models for stance detection, temporal classification, and uncertainty estimation in central bank communications."
+    }
+  },
+  "rai_dropped": {
+    "data_collection": {
+      "quote": "25,000 sentences taken from the meeting minutes of the 25 central banks referenced in our paper.",
+      "value": "Sentences were extracted from the meeting minutes of 25 central banks."
+    }
+  }
+}

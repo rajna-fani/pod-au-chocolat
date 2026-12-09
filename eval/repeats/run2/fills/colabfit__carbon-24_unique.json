@@ -1,0 +1,23 @@
+{
+  "description": "Carbon-24 Unique is a curated set of 4,250 unique carbon crystal structures derived from the carbon-24 dataset. Duplicates, including enantiomorph pairs, were removed using StructureMatcher. The data is split into training, validation, and test sets, with additional splits based on the number of atoms per unit cell. The dataset is organized in Parquet files with detailed structural metadata.",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "carbon",
+    "materials",
+    "DFT",
+    "generative modeling",
+    "unique structures",
+    "dataset splits"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "The carbon datasets and dataset splits below have been cultivated from carbon-24 (Pickard 2020, doi: 10.24435/materialscloud:2020.0026/v1).",
+      "value": "The data was gathered from the carbon-24 dataset, with duplicates removed using StructureMatcher to ensure unique structures."
+    },
+    "data_use_cases": {
+      "quote": "The carbon-24_unique dataset was used with the following datasets for the 2025 NeurIPS Datasets & Benchmarks:",
+      "value": "The dataset is intended for generative modeling and materials discovery tasks, and was used in the 2025 NeurIPS Datasets & Benchmarks."
+    }
+  },
+  "rai_dropped": {}
+}

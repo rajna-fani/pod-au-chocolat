@@ -1,0 +1,23 @@
+{
+  "description": "FGBench is a benchmark dataset for molecular property reasoning at the functional group level. It contains question\u2011answer pairs that ask how functional groups affect property changes, along with SMILES representations and functional group annotations for target and reference molecules. The data is organized into train and test splits, each record including fields such as question, answer, target_smiles, ref_smiles, and various group\u2011difference descriptors.",
+  "license": "MIT",
+  "keywords": [
+    "chemistry",
+    "biology",
+    "molecule",
+    "functional group",
+    "property",
+    "language model"
+  ],
+  "rai": {
+    "data_collection": {
+      "quote": "This dataset is constructed with functional group information based on MoleculeNet dataset.",
+      "value": "The dataset was built from MoleculeNet, using functional group information extracted from its molecular data."
+    },
+    "data_use_cases": {
+      "quote": "FGBench: A Dataset and Benchmark for Molecular Property Reasoning at Functional Group-Level in Large Language Models",
+      "value": "FGBench is designed as a benchmark for large language models to assess their ability to reason about how functional groups influence molecular properties."
+    }
+  },
+  "rai_dropped": {}
+}
