@@ -1,0 +1,33 @@
+{
+  "title": "Pod au Chocolat",
+  "description": "Bake a Hugging Face dataset or a zipped folder into validated Croissant metadata. Optional model fill of description, license and RAI fields through your own vLLM endpoint, kept only when grounded in the dataset card. For the model fill, also add RUNPOD_API_KEY to the endpoint env as a Runpod secret ({{ RUNPOD_SECRET_your_key_name }}).",
+  "type": "serverless",
+  "category": "language",
+  "config": {
+    "runsOn": "CPU",
+    "cpuFlavor": "cpu3c",
+    "containerDiskInGb": 10,
+    "env": [
+      {
+        "key": "PAC_ENDPOINT_ID",
+        "input": {
+          "name": "vLLM endpoint ID",
+          "type": "string",
+          "description": "Optional. ID of a Runpod vLLM endpoint used for the model fill. Leave empty to run structure only. Also needs RUNPOD_API_KEY set as a Runpod secret on this endpoint.",
+          "default": "",
+          "advanced": false
+        }
+      },
+      {
+        "key": "PAC_MODEL",
+        "input": {
+          "name": "Model name",
+          "type": "string",
+          "description": "Model name served by the vLLM endpoint.",
+          "default": "gpt-oss-20b",
+          "advanced": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "bake_agentif_no_model",
+      "input": {
+        "source": "THU-KEG/AgentIF",
+        "use_model": false
+      },
+      "timeout": 300000
+    }
+  ],
+  "config": {
+    "cpuFlavor": "cpu3c",
+    "env": []
+  }
+}
