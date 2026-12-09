@@ -1,0 +1,26 @@
+{
+  "name": "pod-au-chocolat-gpt-oss-20b",
+  "hub": {
+    "repo": "runpod-workers/worker-vllm",
+    "release": "v2.32.2"
+  },
+  "type": "QUEUE",
+  "gpuIds": "AMPERE_48,ADA_48_PRO",
+  "gpuCount": 1,
+  "minCudaVersion": "13.0",
+  "containerDiskInGb": 40,
+  "workersMin": 0,
+  "workersMax": 2,
+  "idleTimeout": 120,
+  "flashboot": "FLASHBOOT",
+  "env": {
+    "MODEL_NAME": "openai/gpt-oss-20b",
+    "MAX_MODEL_LEN": "32768",
+    "GPU_MEMORY_UTILIZATION": "0.90",
+    "ENABLE_PREFIX_CACHING": "true",
+    "ENABLE_AUTO_TOOL_CHOICE": "true",
+    "TOOL_CALL_PARSER": "openai",
+    "REASONING_PARSER": "openai_gptoss",
+    "OPENAI_SERVED_MODEL_NAME_OVERRIDE": "gpt-oss-20b"
+  }
+}
