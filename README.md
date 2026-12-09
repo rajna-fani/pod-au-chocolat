@@ -26,6 +26,8 @@
 
 pod-au-chocolat drafts those fields. Point it at a Hugging Face dataset or drop in your files. croissant-baker reads the structure, gpt-oss-20b on a Runpod Serverless endpoint reads the dataset card and drafts the prose, and a plain string check throws out any RAI field the model can't back with a verbatim quote from the card. What's left gets baked into the file and run through the validator.
 
+<p align="center"><b><a href="https://xn144engyy4jc1-8000.proxy.runpod.net">Try it live on Runpod</a></b> · <a href="https://xn144engyy4jc1-8000.proxy.runpod.net/?example=Xinran0906/CineTechBench">open a cached example</a></p>
+
 <p align="center"><img src="assets/demo.png" width="860" alt="Web demo showing a baked Croissant with RAI fields and their supporting quotes"></p>
 
 ## Results
@@ -66,6 +68,7 @@ Per-dataset rows are in [`eval/results/rows.json`](eval/results/rows.json), ever
 |---|---|
 | Model | `openai/gpt-oss-20b` on the [vLLM worker](https://github.com/runpod-workers/worker-vllm) from the Runpod Hub, one 48 GB GPU, queue endpoint, OpenAI-compatible route |
 | Scaling | 0 to 2 workers, FlashBoot, scales to zero after 2 minutes idle, billed per second |
+| Web demo | The FastAPI app on a Runpod CPU pod (4 vCPU), cloned from this repo at boot, with the API key in a Runpod secret |
 | Worker | `handler.py` + `Dockerfile` + `.runpod/hub.json` package the whole pipeline as a CPU Serverless worker that is ready to list on the Hub |
 | Config | [`deploy/endpoint.json`](deploy/endpoint.json) holds the exact endpoint settings |
 
